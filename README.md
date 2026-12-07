@@ -42,6 +42,12 @@ python3 -I tools/build.py data/hsk_raw.json data/glosses.json hsk-reader.html
 - `preview/index.html` + `preview/examples.json` for local testing, and
 - `dist/index.html` + `dist/examples.json`, the files published to the live version.
 
+## Deploy on Vercel
+
+Import this repository in Vercel; no settings are needed. `vercel.json` runs `tools/build.py`
+(Python 3, standard library only) and serves the `dist/` folder, so the site's home page is
+`dist/index.html`.
+
 ## Run locally
 
 ```bash

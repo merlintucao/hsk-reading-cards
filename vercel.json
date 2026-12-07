@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "python3 -I tools/build.py data/hsk_raw.json data/glosses.json hsk-reader.html",
+  "outputDirectory": "dist"
+}

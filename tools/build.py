@@ -117,5 +117,7 @@ print("published page written to dist/index.html")
 
 import shutil
 if os.path.exists("data/examples.json"):
-    shutil.copy("data/examples.json", "preview/examples.json")
-    print("copied data/examples.json to preview/")
+    # The page fetches examples.json from beside itself, so both outputs need a copy.
+    for out_dir in ("preview", "dist"):
+        shutil.copy("data/examples.json", f"{out_dir}/examples.json")
+    print("copied data/examples.json to preview/ and dist/")
