@@ -963,7 +963,7 @@ async function logOut() {
 }
 function acctErrorText(code) {
   return ({
-    "bad-id": L("An ID has 3–20 letters or numbers, like minh.hsk (dots, dashes and underscores are fine in the middle).", "ID gồm 3–20 chữ cái không dấu hoặc số, ví dụ minh.hsk (có thể có dấu chấm, gạch ngang, gạch dưới ở giữa)."),
+    "bad-id": L("An ID has 1–20 letters or numbers, like minh.hsk (dots, dashes and underscores are fine in the middle).", "ID gồm 1–20 chữ cái không dấu hoặc số, ví dụ minh.hsk (có thể có dấu chấm, gạch ngang, gạch dưới ở giữa)."),
     taken: L("That ID is taken. Choose another, or log in if it’s yours.", "ID này đã có người dùng. Hãy chọn ID khác, hoặc đăng nhập nếu đó là ID của bạn."),
     "not-found": L("There’s no account with that ID. Check the spelling, or create it.", "Không có tài khoản nào với ID này. Hãy kiểm tra lại, hoặc tạo tài khoản mới."),
     "slow-down": L("Too many tries from this network. Try again later.", "Mạng này thử quá nhiều lần. Hãy thử lại sau."),
@@ -2268,6 +2268,7 @@ function renderPrefs() {
         </div>
       </div>
     </div>
+    ${ACCT_API ? "" : `
     <div class="group">
       <div class="setting setting-col">
         <div class="setting-text"><b>${L("Move progress to another device", "Chuyển tiến độ sang thiết bị khác")}</b><span>${L("Copy a code here, then paste it in Settings on your other phone or computer. The two are combined: for each word, the most recent review wins.", "Sao chép mã ở đây, rồi dán vào phần Cài đặt trên điện thoại hoặc máy tính kia. Tiến độ hai bên được gộp lại: với mỗi từ, lần ôn gần nhất được giữ.")}</span></div>
@@ -2284,6 +2285,7 @@ function renderPrefs() {
         <p class="code-msg" id="code-in-msg" role="status"></p>
       </div>
     </div>
+    `}
     <div class="group">
       <div class="setting">
         <div class="setting-text"><b>${L("Reset progress", "Đặt lại tiến độ")}</b><span>${loggedIn() ? L(`Start all 500 words from new on every device logged in as ${esc(acct.id)}.`, `Học lại cả 500 từ từ đầu trên mọi thiết bị đăng nhập bằng ${esc(acct.id)}.`) : L("Start all 500 words from new on this device.", "Học lại cả 500 từ từ đầu trên thiết bị này.")}</span></div>
@@ -2326,7 +2328,9 @@ function renderPrefs() {
   }
 }
 
+// The copy-and-paste code is only on the claude.ai version: where accounts exist, they sync instead.
 function bindProgressCode() {
+  if (!document.getElementById("code-copy")) return;
   let code = "";
   const out = document.getElementById("code-out"), outMsg = document.getElementById("code-out-msg");
   const inp = document.getElementById("code-in"), load = document.getElementById("code-load"), inMsg = document.getElementById("code-in-msg");

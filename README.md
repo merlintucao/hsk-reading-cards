@@ -17,8 +17,9 @@ Live version: https://claude.ai/artifact/Xi9es5fsfjhxYuxCfqmRqf
   logging in with just an **ID** (no password) syncs progress across phone and computer: changes are sent a
   few seconds after they happen, and fetched when the app opens, comes back to the front, or once a minute.
   For each word the most recent review wins, so studying on two devices never loses anything.
-- **Move progress by code:** Settings › *Move progress to another device* gives a code to paste on another
-  device, with no account (this is the only way on the claude.ai version, which can't reach a server).
+- **Move progress by code (claude.ai version only):** that version can't reach a server, so it has no
+  accounts; instead Settings › *Move progress to another device* gives a code to paste on another device.
+  The Vercel site doesn't show this section, since accounts sync there.
 
 ## Project layout
 
@@ -70,7 +71,7 @@ Accounts need a database. Until one is connected, the site works in guest mode a
 
 ### How accounts work
 
-- An account is just an ID: 3–20 lowercase letters, digits, `.`, `-` or `_`. There is no password, so
+- An account is just an ID: 1–20 lowercase letters, digits, `.`, `-` or `_` (a single letter is allowed). There is no password, so
   anyone who types an ID gets into that account; the app asks people to pick an ID others won't guess.
 - One network can make 60 login or create attempts an hour, which slows down guessing IDs.
 - Each logged-in device holds a random token; the server keeps only its SHA-256. Log out ends it.

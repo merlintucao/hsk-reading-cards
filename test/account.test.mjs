@@ -16,8 +16,9 @@ const byId = st => Object.fromEntries(st.c.map(x => [x[0], x]));
 
 test("ids", () => {
   assert.equal(normId("  Minh.HSK "), "minh.hsk");
-  for (const ok of ["minh", "minh.hsk", "a_1-b", "abc"]) assert.ok(isId(ok), ok);
-  for (const bad of ["ab", ".minh", "minh.", "mình", "a b c", "x".repeat(21)]) assert.ok(!isId(bad), bad);
+  assert.equal(normId("M"), "m");
+  for (const ok of ["m", "7", "ab", "minh", "minh.hsk", "a_1-b", "x".repeat(20)]) assert.ok(isId(ok), ok);
+  for (const bad of ["", ".", "-m", ".minh", "minh.", "mình", "a b c", "x".repeat(21)]) assert.ok(!isId(bad), bad);
 });
 
 test("validate and merge progress", () => {
@@ -69,7 +70,7 @@ test("unknown IDs, floods and bad input are refused", async () => {
   assert.equal(r.status, 404);
   assert.deepEqual(await r.json(), { error: "not-found" });
 
-  assert.equal((await handleAccount(acct({ action: "create", id: "x" }), store)).status, 400);
+  assert.equal((await handleAccount(acct({ action: "create", id: ".x" }), store)).status, 400);
   assert.equal((await handleAccount(acct({ action: "create", id: "okay", state: { c: [["bad"]] } }), store)).status, 400);
   assert.equal((await handleAccount(new Request("http://x/api/account", { method: "POST", body: "x".repeat(300000) }), store)).status, 400);
   assert.equal((await readSync(syncGet("not-a-real-token-but-long-enough-xx"), store)).status, 401);
