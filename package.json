@@ -1,0 +1,13 @@
+{
+  "name": "hsk-reading-cards",
+  "private": true,
+  "description": "HSK 1-2 reading flashcards with spaced review and optional accounts for sync.",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

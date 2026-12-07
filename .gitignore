@@ -9,3 +9,6 @@ audio-test/
 __pycache__/
 *.pyc
 .claude/settings.local.json
+artifact/
+node_modules/
+.vercel/

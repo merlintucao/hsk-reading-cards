@@ -95,7 +95,9 @@ with open("preview/index.html", "w", encoding="utf-8") as f:
             'body{margin:0}[hidden]{display:none!important}</style></head><body>' + page + '</body></html>')
 print("preview written to preview/index.html")
 
-# The published page: one complete document (head elements in <head>), with the same base frame as before.
+# The published pages: one complete document each (head elements in <head>).
+#   dist/      the Vercel site: accounts on (the page talks to the /api functions)
+#   artifact/  the claude.ai version: guest only (that page can't reach a server)
 SEARCH = ("A phone-friendly flashcard app for reading HSK 1 and HSK 2 Chinese vocabulary with spaced review. "
           "Learners read the characters, flip each card for tone-coloured pinyin, the meaning in English or Vietnamese, "
           "audio and an example sentence, and practise grammar patterns in short drills. "
@@ -104,20 +106,25 @@ split = page.index('<div class="app" id="app">')
 head_part, body_part = page[:split], page[split:]
 title = re.search(r"<title>.*?</title>\n?", head_part).group(0)
 head_part = head_part.replace(title, "", 1)
-os.makedirs("dist", exist_ok=True)
-with open("dist/index.html", "w", encoding="utf-8") as f:
-    f.write('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
-            + title.strip() + '\n<meta name="claude:search" content="' + SEARCH + '">\n'
-            '<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}'
-            'html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}'
-            'img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>\n'
-            + head_part.strip() + '\n</head><body>\n' + body_part.strip() + '\n</body></html>\n')
-print("published page written to dist/index.html")
+
+def write_site(out_dir, extra_head=""):
+    os.makedirs(out_dir, exist_ok=True)
+    with open(f"{out_dir}/index.html", "w", encoding="utf-8") as f:
+        f.write('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
+                '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
+                + title.strip() + '\n<meta name="claude:search" content="' + SEARCH + '">\n'
+                '<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}'
+                'html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}'
+                'img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>\n'
+                + extra_head + head_part.strip() + '\n</head><body>\n' + body_part.strip() + '\n</body></html>\n')
+    print(f"page written to {out_dir}/index.html")
+
+write_site("dist", '<script>window.HSK_CONFIG = { api: "/api" };</script>\n')
+write_site("artifact")
 
 import shutil
 if os.path.exists("data/examples.json"):
-    # The page fetches examples.json from beside itself, so both outputs need a copy.
-    for out_dir in ("preview", "dist"):
+    # The page fetches examples.json from beside itself, so every output needs a copy.
+    for out_dir in ("preview", "dist", "artifact"):
         shutil.copy("data/examples.json", f"{out_dir}/examples.json")
-    print("copied data/examples.json to preview/ and dist/")
+    print("copied data/examples.json to preview/, dist/ and artifact/")

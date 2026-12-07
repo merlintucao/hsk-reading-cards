@@ -599,6 +599,19 @@ h4 { font-size: 18px; font-weight: 600; line-height: 1.35; }
 .code-msg:empty { display: none; }
 .code-msg.ok { color: var(--success); }
 .code-msg.bad { color: var(--error); }
+.code-line { min-height: 48px; resize: none; }
+.acct-form { display: flex; flex-direction: column; gap: 12px; }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--text-2); }
+.acct-id { color: var(--text-1); }
+.acct-chip {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; padding: 0 16px;
+  border-radius: var(--r-pill); border: 1px solid var(--border); background: var(--sunken); color: var(--text-2);
+  font: 600 14px/1 var(--f-ui); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.acct-chip::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--text-3); }
+.acct-chip[data-mode="ok"]::before { background: var(--success); }
+.acct-chip[data-mode="error"]::before { background: var(--error); }
+.acct-chip[data-mode="guest"] { color: var(--nebula); border-color: rgba(167, 139, 250, .5); }
 .about a { color: var(--nebula); }
 
 @media (prefers-reduced-motion: reduce) {
@@ -703,13 +716,13 @@ function today() {
 /* ================= state ================= */
 const DEFAULT_LANG = /^vi\b/i.test(navigator.language || "") ? "vi" : "en";
 const DEFAULT_SETTINGS = { lang: DEFAULT_LANG, newPerDay: 10, pinyinFront: false, font: "serif", deck: "both", audioOnFlip: true, grammarSort: "level", exPinyin: true, exEnglish: true };
-const freshState = () => ({ cards: {}, settings: { ...DEFAULT_SETTINGS }, daily: { day: today(), newDone: 0, revDone: 0, extra: 0, gramDone: 0 }, gseen: [], gcards: {}, updatedAt: 0 });
+const freshState = () => ({ cards: {}, settings: { ...DEFAULT_SETTINGS }, daily: { day: today(), newDone: 0, revDone: 0, extra: 0, gramDone: 0 }, gseen: [], gcards: {}, updatedAt: 0, epoch: 0 });
 let S = freshState();
 
 function serialize() {
   const cards = Object.entries(S.cards).map(([id, c]) => [+id, c.s, c.d, c.i, Math.round(c.e * 100), c.r, c.l, c.m || 0, c.t || 0]);
   const gcards = Object.entries(S.gcards).map(([k, c]) => [k, c.s, c.d, c.i, Math.round(c.e * 100), c.r, c.l, c.m || 0, c.t || 0]);
-  return { v: 1, cards, settings: S.settings, daily: S.daily, gseen: S.gseen, gcards, updatedAt: S.updatedAt };
+  return { v: 1, cards, settings: S.settings, daily: S.daily, gseen: S.gseen, gcards, updatedAt: S.updatedAt, ep: S.epoch || 0 };
 }
 function deserialize(o) {
   const st = freshState();
@@ -739,6 +752,7 @@ function deserialize(o) {
     st.gcards[a[0]] = { s: a[1] === 1 ? 1 : 2, d: +a[2] || 0, i: +a[3] || 0, e: (+a[4] || 250) / 100, r: +a[5] || 0, l: +a[6] || 0, m: +a[7] || 0, t: +a[8] || 0 };
   }
   st.updatedAt = +o.updatedAt || 0;
+  st.epoch = +o.ep || 0;
   return st;
 }
 function rollDay() {
@@ -760,15 +774,23 @@ function checkStorage() {
   catch (e) { storageOk = false; }
 }
 function syncText() {
+  if (storageOk && ACCT_API) return loggedIn()
+    ? L(`Logged in as ${acct.id}. `, `Đã đăng nhập: ${acct.id}. `) + syncLine()
+    : L("Guest mode: progress is saved on this device only. Log in in Settings to sync it across your devices.", "Chế độ khách: tiến độ chỉ lưu trên thiết bị này. Đăng nhập trong phần Cài đặt để đồng bộ giữa các thiết bị.");
   return storageOk
     ? L("Progress is saved in this browser, on this device only. To use another device, copy a code in Settings.", "Tiến độ được lưu trong trình duyệt này, chỉ trên thiết bị này. Muốn dùng thiết bị khác, hãy sao chép mã trong phần Cài đặt.")
     : L("This browser isn't saving progress, so it resets when the page closes. Private browsing can cause this.",
         "Trình duyệt này không lưu được tiến độ nên sẽ mất khi đóng trang. Chế độ duyệt riêng tư có thể gây ra điều này.");
 }
-function paintSync(el) { el.dataset.mode = storageOk ? "account" : "error"; el.textContent = syncText(); }
-function commit() {
+function paintSync(el) {
+  el.dataset.mode = !storageOk || (loggedIn() && syncStatus === "error") ? "error" : !ACCT_API || (loggedIn() && syncStatus === "ok") ? "account" : "";
+  el.textContent = syncText();
+}
+// Saves progress on this device; when logged in, also queues a sync (unless the change came from one).
+function commit(opts) {
   S.updatedAt = Date.now();
   saveLocal();
+  if (!(opts && opts.fromSync)) markDirty();
 }
 
 /* ---------- moving progress between devices: a copy-and-paste code ---------- */
@@ -811,11 +833,25 @@ async function readCode(text) {
   return { c: unpack(o.c), g: unpack(o.g), s: o.s, d: o.d };
 }
 // Combine another device's progress into this one: for each word or pattern, the newer review wins.
-function mergeProgress(o) {
+function mergeProgress(o, opts) {
+  const fromSync = !!(opts && opts.fromSync);
   const inc = deserialize({ cards: o.c, gcards: o.g, gseen: o.s, daily: o.d });
+  const ep = +o.e || 0, mine = S.epoch || 0;
+  if (fromSync && ep !== mine) {
+    // The account was reset on another device: take its progress as it is.
+    if (ep > mine) {
+      S.cards = inc.cards; S.gcards = inc.gcards; S.gseen = inc.gseen; S.epoch = ep;
+      S.daily = inc.daily.day === S.daily.day ? inc.daily : { day: S.daily.day, newDone: 0, revDone: 0, extra: 0, gramDone: 0 };
+      commit({ fromSync: true });
+      return { words: 0, grammar: 0, same: 0, changed: true };
+    }
+    // This device was reset after the account's copy: keep ours and send it.
+    markDirty();
+    return { words: 0, grammar: 0, same: 0, changed: false };
+  }
   const tm = c => Math.round((c.t || 0) / 60000); // codes keep review times to the minute
   const newer = (a, b) => (tm(a) !== tm(b) ? tm(a) > tm(b) : a.r !== b.r ? a.r > b.r : a.d > b.d);
-  const res = { words: 0, grammar: 0, same: 0 };
+  const res = { words: 0, grammar: 0, same: 0, seen: 0, daily: 0 };
   for (const [id, c] of Object.entries(inc.cards)) {
     const mine = S.cards[id];
     if (!mine || newer(c, mine)) { S.cards[id] = c; res.words++; } else res.same++;
@@ -824,11 +860,212 @@ function mergeProgress(o) {
     const mine = S.gcards[k];
     if (!mine || newer(c, mine)) { S.gcards[k] = c; res.grammar++; }
   }
-  for (const k of inc.gseen) if (!S.gseen.includes(k)) S.gseen.push(k);
-  if (inc.daily.day === S.daily.day) for (const f of ["newDone", "revDone", "extra", "gramDone"]) S.daily[f] = Math.max(S.daily[f] || 0, inc.daily[f] || 0);
-  commit();
+  for (const k of inc.gseen) if (!S.gseen.includes(k)) { S.gseen.push(k); res.seen++; }
+  if (inc.daily.day === S.daily.day) for (const f of ["newDone", "revDone", "extra", "gramDone"]) {
+    const v = Math.max(S.daily[f] || 0, inc.daily[f] || 0);
+    if (v !== (S.daily[f] || 0)) { S.daily[f] = v; res.daily++; }
+  }
+  res.changed = res.words + res.grammar + res.seen + res.daily > 0;
+  if (res.changed) commit({ fromSync });
   return res;
 }
+
+/* ---------- accounts: ID + 4-digit PIN, syncing progress across devices ---------- */
+// Only on the self-hosted version, whose page sets window.HSK_CONFIG.api (the claude.ai page can't
+// reach a server). Guests keep progress on the device; logged-in devices send changes a few seconds
+// after they happen and fetch the account's progress when the app opens, comes back to the front,
+// or once a minute while it is open. Both sides combine progress: the newest review of each card wins.
+const ACCT_API = (window.HSK_CONFIG && window.HSK_CONFIG.api) || null;
+const ACCT_KEY = "hsk-reading-account-v1";
+let acct = { id: "", token: "", v: "", at: 0 };
+let syncStatus = "idle", syncErr = "", syncTimer = 0, syncBusy = false, syncAgain = false, syncDirty = false;
+const loggedIn = () => !!(ACCT_API && acct.id && acct.token);
+function loadAcct() {
+  try {
+    const o = JSON.parse(localStorage.getItem(ACCT_KEY) || "null");
+    if (o && typeof o.id === "string" && typeof o.token === "string" && o.id && o.token) acct = { id: o.id, token: o.token, v: String(o.v || ""), at: +o.at || 0 };
+  } catch (e) { /* storage blocked */ }
+}
+function saveAcct() {
+  try { if (acct.id) localStorage.setItem(ACCT_KEY, JSON.stringify(acct)); else localStorage.removeItem(ACCT_KEY); } catch (e) { /* storage blocked */ }
+}
+function packState() { const st = serialize(); return { c: st.cards, g: st.gcards, s: st.gseen, d: st.daily, e: st.ep }; }
+function markDirty() { if (!loggedIn()) return; syncDirty = true; scheduleSync(); }
+function scheduleSync(ms = 2500) { if (!loggedIn()) return; clearTimeout(syncTimer); syncTimer = setTimeout(() => syncNow(), ms); }
+function setSyncStatus(st, err) {
+  syncStatus = st; syncErr = err || "";
+  document.querySelectorAll("[data-sync]").forEach(paintSync);
+  paintAcctStatus(); paintAcctChip();
+}
+async function api(path, opts = {}) {
+  const headers = { "content-type": "application/json" };
+  if (opts.auth) headers.authorization = "Bearer " + acct.token;
+  let r;
+  try {
+    r = await fetch(ACCT_API + path, { method: opts.body ? "POST" : "GET", headers, cache: "no-store", keepalive: !!opts.keepalive,
+      body: opts.body ? JSON.stringify(opts.body) : undefined });
+  } catch (e) { throw Object.assign(new Error("offline"), { status: 0 }); }
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(j.error || "http-" + r.status), { status: r.status });
+  return j;
+}
+function applyRemote(state) {
+  const res = mergeProgress(state, { fromSync: true });
+  // Refresh lists and counts, but never pull the page out from under a card or drill in progress.
+  if (res.changed && (view === "today" || view === "words" || view === "grammar") && !document.getElementById("sheet-root").firstChild) render();
+}
+async function syncNow(opts = {}) {
+  if (!loggedIn()) return;
+  if (syncBusy) { syncAgain = true; return; }
+  clearTimeout(syncTimer);
+  syncBusy = true;
+  const push = syncDirty;
+  syncDirty = false;
+  setSyncStatus("syncing");
+  try {
+    const j = push
+      ? await api("/sync", { auth: true, body: { state: packState() }, keepalive: opts.keepalive })
+      : await api("/sync?v=" + encodeURIComponent(acct.v), { auth: true });
+    if (j.state) applyRemote(j.state);
+    acct.v = String(j.v); acct.at = Date.now(); saveAcct();
+    setSyncStatus("ok");
+  } catch (e) {
+    if (push) syncDirty = true;
+    if (e.message === "logged-out") {
+      endLogin();
+      setSyncStatus("idle");
+      showToast(L("You were logged out. Log in again in Settings to keep syncing.", "Bạn đã bị đăng xuất. Hãy đăng nhập lại trong phần Cài đặt để tiếp tục đồng bộ."));
+    } else setSyncStatus(e.status === 0 ? "offline" : "error", e.message);
+  } finally {
+    syncBusy = false;
+    if (syncAgain) { syncAgain = false; scheduleSync(300); }
+  }
+}
+async function logIn(action, id, pin) {
+  const j = await api("/account", { body: { action, id, pin, state: packState() } });
+  acct = { id: j.id, token: j.token, v: String(j.v), at: 0 };
+  syncDirty = false;
+  // The server has already combined this device's progress with the account's: adopt its reset count
+  // so this device can't replace the account's progress with an older reset of its own.
+  S.epoch = +j.state.e || 0;
+  applyRemote(j.state);
+  acct.at = Date.now(); saveAcct();
+  setSyncStatus("ok");
+}
+function endLogin() { acct = { id: "", token: "", v: "", at: 0 }; saveAcct(); clearTimeout(syncTimer); syncDirty = false; }
+async function logOut() {
+  if (syncDirty) await syncNow();  // send the last reviews first
+  const token = acct.token;
+  endLogin();
+  setSyncStatus("idle");
+  try { await fetch(ACCT_API + "/account", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token }, body: JSON.stringify({ action: "logout" }) }); }
+  catch (e) { /* the token expires on its own */ }
+}
+function acctErrorText(code) {
+  return ({
+    "bad-id": L("An ID has 3–20 letters or numbers, like minh.hsk (dots, dashes and underscores are fine in the middle).", "ID gồm 3–20 chữ cái không dấu hoặc số, ví dụ minh.hsk (có thể có dấu chấm, gạch ngang, gạch dưới ở giữa)."),
+    "bad-pin": L("The PIN is 4 digits.", "Mã PIN gồm 4 chữ số."),
+    taken: L("That ID is taken. Choose another, or log in if it’s yours.", "ID này đã có người dùng. Hãy chọn ID khác, hoặc đăng nhập nếu đó là ID của bạn."),
+    wrong: L("Wrong ID or PIN.", "Sai ID hoặc mã PIN."),
+    locked: L("Too many wrong PINs for this ID. Try again later.", "Nhập sai PIN quá nhiều lần với ID này. Hãy thử lại sau."),
+    "slow-down": L("Too many tries from this network. Try again later.", "Mạng này thử quá nhiều lần. Hãy thử lại sau."),
+    "not-configured": L("Accounts aren’t set up on this server yet.", "Máy chủ này chưa được cài đặt tài khoản."),
+    offline: L("Can’t reach the server. Check your internet connection.", "Không kết nối được máy chủ. Hãy kiểm tra kết nối mạng."),
+  })[code] || L("Something went wrong. Try again in a moment.", "Có lỗi xảy ra. Hãy thử lại sau giây lát.");
+}
+function syncAgo() {
+  const m = Math.floor((Date.now() - acct.at) / 60000);
+  if (m < 1) return L("just now", "vừa xong");
+  if (m < 60) return L(`${m} min ago`, `${m} phút trước`);
+  if (m < 1440) return L(`${Math.floor(m / 60)} h ago`, `${Math.floor(m / 60)} giờ trước`);
+  return L(`${Math.floor(m / 1440)} d ago`, `${Math.floor(m / 1440)} ngày trước`);
+}
+function syncLine() {
+  if (syncStatus === "syncing") return L("Syncing…", "Đang đồng bộ…");
+  if (syncStatus === "offline") return L("Offline. Progress is saved here and will sync when you’re back online.", "Đang ngoại tuyến. Tiến độ đã lưu trên máy và sẽ đồng bộ khi có mạng.");
+  if (syncStatus === "error") return acctErrorText(syncErr);
+  return acct.at ? L(`Synced ${syncAgo()}.`, `Đã đồng bộ ${syncAgo()}.`) : L("Not synced yet.", "Chưa đồng bộ.");
+}
+function acctChipHtml() {
+  if (!ACCT_API) return "";
+  return `<button class="acct-chip" id="acct-chip" data-mode="${loggedIn() ? (syncStatus === "error" ? "error" : syncStatus === "ok" ? "ok" : "") : "guest"}">${
+    loggedIn() ? esc(acct.id) : L("Guest · Log in", "Khách · Đăng nhập")}</button>`;
+}
+function paintAcctChip() {
+  const el = document.getElementById("acct-chip");
+  if (el) { el.outerHTML = acctChipHtml(); bindAcctChip(); }
+}
+function bindAcctChip() { const el = document.getElementById("acct-chip"); if (el) el.onclick = () => go("prefs"); }
+let acctForm = ""; // "", "login" or "create"
+function acctPanelInner() {
+  if (loggedIn()) return `<div class="setting setting-col">
+      <div class="setting-text"><b>${L("Account", "Tài khoản")}</b><span>${L("Logged in as", "Đã đăng nhập với ID")} <b class="acct-id">${esc(acct.id)}</b>. ${L("Your progress syncs on every device where you log in.", "Tiến độ được đồng bộ trên mọi thiết bị bạn đăng nhập.")}</span></div>
+      <p class="code-msg" id="acct-status" role="status"></p>
+      <div class="code-btns">
+        <button class="btn btn-small" id="acct-sync">${L("Sync now", "Đồng bộ ngay")}</button>
+        <button class="btn btn-small" id="acct-out">${L("Log out", "Đăng xuất")}</button>
+      </div>
+    </div>`;
+  const create = acctForm === "create";
+  const body = acctForm ? `<form class="acct-form" id="acct-form" novalidate>
+        <label class="field"><span>ID</span><input id="acct-id" class="code-box code-line" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20" placeholder="minh.hsk"></label>
+        <label class="field"><span>${L("4-digit PIN", "Mã PIN 4 số")}</span><input id="acct-pin" class="code-box code-line" type="password" inputmode="numeric" maxlength="4" autocomplete="${create ? "new-password" : "current-password"}" placeholder="••••"></label>
+        ${create ? `<p class="code-msg">${L("Pick an ID you’ll remember, not your real name. A forgotten PIN can’t be recovered.", "Hãy chọn ID dễ nhớ, không nên dùng tên thật. Không thể lấy lại mã PIN nếu quên.")}</p>` : ""}
+        <div class="code-btns">
+          <button class="btn btn-small btn-primary" type="submit" id="acct-go">${create ? L("Create account", "Tạo tài khoản") : L("Log in", "Đăng nhập")}</button>
+          <button class="btn btn-small" type="button" id="acct-cancel">${L("Cancel", "Hủy")}</button>
+        </div>
+        <p class="code-msg" id="acct-msg" role="status"></p>
+      </form>` : `<div class="code-btns">
+        <button class="btn btn-small btn-primary" id="acct-login">${L("Log in", "Đăng nhập")}</button>
+        <button class="btn btn-small" id="acct-create">${L("Create account", "Tạo tài khoản")}</button>
+      </div>`;
+  return `<div class="setting setting-col">
+      <div class="setting-text"><b>${create ? L("Create an account", "Tạo tài khoản") : acctForm ? L("Log in", "Đăng nhập") : L("Guest mode", "Chế độ khách")}</b><span>${
+        create ? L("Your progress on this device goes into the new account.", "Tiến độ trên thiết bị này sẽ được đưa vào tài khoản mới.")
+        : acctForm ? L("Progress on this device is combined with your account’s.", "Tiến độ trên thiết bị này sẽ được gộp với tiến độ của tài khoản.")
+        : L("Progress is saved on this device only. Log in with an ID and a 4-digit PIN to sync it across your phone and computer.", "Tiến độ chỉ được lưu trên thiết bị này. Đăng nhập bằng ID và mã PIN 4 số để đồng bộ giữa điện thoại và máy tính.")}</span></div>
+      ${body}
+    </div>`;
+}
+function paintAcctStatus() {
+  const el = document.getElementById("acct-status");
+  if (!el) return;
+  el.textContent = syncLine();
+  el.className = "code-msg" + (syncStatus === "error" ? " bad" : syncStatus === "ok" ? " ok" : "");
+}
+function bindAcctPanel() {
+  const panel = document.getElementById("acct-panel");
+  if (!panel) return;
+  const redraw = () => { panel.innerHTML = acctPanelInner(); bindAcctPanel(); };
+  const on = (id, fn) => { const el = document.getElementById(id); if (el) el.onclick = fn; };
+  paintAcctStatus();
+  on("acct-login", () => { acctForm = "login"; redraw(); document.getElementById("acct-id").focus(); });
+  on("acct-create", () => { acctForm = "create"; redraw(); document.getElementById("acct-id").focus(); });
+  on("acct-cancel", () => { acctForm = ""; redraw(); });
+  on("acct-sync", () => { markDirty(); syncNow(); });
+  on("acct-out", async () => { await logOut(); acctForm = ""; redraw(); });
+  const form = document.getElementById("acct-form");
+  if (form) form.onsubmit = async e => {
+    e.preventDefault();
+    const msg = document.getElementById("acct-msg"), btn = document.getElementById("acct-go");
+    const id = document.getElementById("acct-id").value, pin = document.getElementById("acct-pin").value.trim();
+    btn.disabled = true; msg.className = "code-msg"; msg.textContent = L("Working…", "Đang xử lý…");
+    try { await logIn(acctForm, id, pin); acctForm = ""; redraw(); }
+    catch (err) { msg.className = "code-msg bad"; msg.textContent = acctErrorText(err.message); btn.disabled = false; }
+  };
+}
+document.addEventListener("visibilitychange", () => {
+  if (!loggedIn()) return;
+  if (document.visibilityState === "visible") syncNow();
+  else if (syncDirty) syncNow({ keepalive: true }); // send the last reviews before the app goes to the background
+});
+window.addEventListener("online", () => syncNow());
+setInterval(() => {
+  if (!loggedIn() || document.visibilityState !== "visible") return;
+  if (!syncBusy) syncNow();
+  paintAcctStatus();
+}, 60000);
 
 /* ================= scheduling ================= */
 const KNOWN_DAYS = 21;
@@ -1249,7 +1486,7 @@ function renderToday() {
   const stars = S.daily.revDone + S.daily.newDone + (S.daily.gramDone || 0);
   $view.innerHTML = `<div class="stack">
     <header class="today-head">
-      <div><p class="date">${esc(dateStr)}</p><h1 class="page-title">${L("HSK Reading Cards", "Thẻ đọc HSK")}</h1></div>
+      <div><p class="date">${esc(dateStr)}</p><h1 class="page-title">${L("HSK Reading Cards", "Thẻ đọc HSK")}</h1>${acctChipHtml()}</div>
       <div class="head-right">
         <span class="star-badge" aria-label="${L(`${stars} stars earned today`, `${stars} sao hôm nay`)}">${STAR_SVG}${stars}<small>${L("today", "hôm nay")}</small></span>
         ${langSegHtml("lang-today")}
@@ -1292,6 +1529,7 @@ function renderToday() {
   const ex = document.getElementById("extra");
   if (ex) ex.onclick = () => { S.daily.extra += 5; commit(); startSession(); };
   bindLangSeg("lang-today");
+  bindAcctChip();
   document.getElementById("deck").onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
     S.settings.deck = b.dataset.deck; commit(); render();
@@ -1991,6 +2229,7 @@ function renderPrefs() {
   const s = S.settings;
   $view.innerHTML = `<div class="stack">
     <h1 class="page-title">${L("Settings", "Cài đặt")}</h1>
+    ${ACCT_API ? `<div class="group" id="acct-panel">${acctPanelInner()}</div>` : ""}
     <div class="group">
       <div class="setting">
         <div class="setting-text"><b>${L("Language", "Ngôn ngữ")}</b><span>EN English · VI Tiếng Việt. ${L("Changes the whole app: menus, word meanings, example translations and grammar lessons.", "Đổi toàn bộ ứng dụng: menu, nghĩa của từ, bản dịch câu ví dụ và bài ngữ pháp.")}</span></div>
@@ -2050,11 +2289,13 @@ function renderPrefs() {
     </div>
     <div class="group">
       <div class="setting">
-        <div class="setting-text"><b>${L("Reset progress", "Đặt lại tiến độ")}</b><span>${L("Start all 500 words from new on this device.", "Học lại cả 500 từ từ đầu trên thiết bị này.")}</span></div>
+        <div class="setting-text"><b>${L("Reset progress", "Đặt lại tiến độ")}</b><span>${loggedIn() ? L(`Start all 500 words from new on every device logged in as ${esc(acct.id)}.`, `Học lại cả 500 từ từ đầu trên mọi thiết bị đăng nhập bằng ${esc(acct.id)}.`) : L("Start all 500 words from new on this device.", "Học lại cả 500 từ từ đầu trên thiết bị này.")}</span></div>
         <button class="btn btn-small" id="reset" ${confirmingReset ? "hidden" : ""}>${L("Reset…", "Đặt lại…")}</button>
       </div>
       ${confirmingReset ? `<div class="confirm">
-        <p>${L(`This erases what you’ve learned for all ${WORDS.length} words, on this device. It can’t be undone.`, `Thao tác này xóa những gì bạn đã học cho cả ${WORDS.length} từ trên thiết bị này. Không thể hoàn tác.`)}</p>
+        <p>${loggedIn()
+          ? L(`This erases what you’ve learned for all ${WORDS.length} words, in your account and on every device logged in as ${esc(acct.id)}. It can’t be undone.`, `Thao tác này xóa những gì bạn đã học cho cả ${WORDS.length} từ, trong tài khoản và trên mọi thiết bị đăng nhập bằng ${esc(acct.id)}. Không thể hoàn tác.`)
+          : L(`This erases what you’ve learned for all ${WORDS.length} words, on this device. It can’t be undone.`, `Thao tác này xóa những gì bạn đã học cho cả ${WORDS.length} từ trên thiết bị này. Không thể hoàn tác.`)}</p>
         <div class="row2"><button class="btn btn-small" id="reset-no">${L("Keep progress", "Giữ tiến độ")}</button><button class="btn btn-small btn-erase" id="reset-yes">${L("Erase progress", "Xóa tiến độ")}</button></div>
       </div>` : ""}
     </div>
@@ -2071,6 +2312,7 @@ function renderPrefs() {
   document.getElementById("xe").onchange = e => { s.exEnglish = e.target.checked; commit(); };
   bindLangSeg("lang-prefs");
   bindProgressCode();
+  bindAcctPanel();
   document.getElementById("ap").onchange = e => { s.audioOnFlip = e.target.checked; commit(); };
   document.getElementById("font").onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
@@ -2081,7 +2323,8 @@ function renderPrefs() {
     document.getElementById("reset-no").onclick = () => { confirmingReset = false; renderPrefs(); };
     document.getElementById("reset-yes").onclick = () => {
       const keep = { ...S.settings };
-      S = freshState(); S.settings = keep; confirmingReset = false; commit(); renderPrefs();
+      const epoch = (S.epoch || 0) + 1; // a reset replaces the account's progress instead of merging with it
+      S = freshState(); S.settings = keep; S.epoch = epoch; confirmingReset = false; commit(); renderPrefs();
     };
   }
 }
@@ -2175,6 +2418,7 @@ window.hskDebug = {
 
 function start(hot) {
   loadLocal();
+  loadAcct();
   rollDay();
   applySettings();
   if (hot && hot.view) {
@@ -2184,6 +2428,7 @@ function start(hot) {
   }
   checkStorage();
   render();
+  if (loggedIn()) { syncDirty = S.updatedAt > acct.at; syncNow(); }
   loadExamples();
 }
 const hotApi = window.claude && window.claude.hot;
