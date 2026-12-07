@@ -1,0 +1,400 @@
+// 看见
+我 看见 他 了 。 = I saw him.
+你 看见 我 的 手机 了 吗 ？ = Have you seen my phone?
+我 在 路上 看见 一 只 猫 。 = I saw a cat on the way.
+// 可以
+我 可以 进来 吗 ？ = May I come in?
+你 可以 坐 这儿 。 = You can sit here.
+这儿 可以 打电话 吗 ？ = Can I make a phone call here?
+// 课
+我们 下午 有 汉语 课 。 = We have Chinese class this afternoon.
+今天 的 课 很 有意思 。 = Today's class was very interesting.
+你 星期 一 有 课 吗 ？ = Do you have class on Monday?
+// 口
+我 家 有 三 口 人 。 = There are three people in my family.
+他 喝 了 一 口 水 。 = He took a sip of water.
+这 个 菜 我 吃 了 一 口 。 = I had a bite of this dish.
+// 块
+这 个 苹果 三 块 钱 。 = This apple is three kuai.
+我 吃 了 一 块 面包 。 = I ate a piece of bread.
+一 杯 咖啡 二 十 块 。 = A cup of coffee is twenty kuai.
+// 来
+你 什么 时候 来 ？ = When are you coming?
+请 来 我 家 吃 饭 。 = Please come to my home for a meal.
+他 来 中国 三 年 了 。 = He has been in China for three years.
+// 老师
+我 的 汉语 老师 是 中国 人 。 = My Chinese teacher is Chinese.
+老师 ， 我 有 一 个 问题 。 = Teacher, I have a question.
+她 是 一 个 好 老师 。 = She's a good teacher.
+// 了
+我 买 了 一 本 书 。 = I bought a book.
+下雨 了 。 = It's raining.
+他 回 家 了 。 = He has gone home.
+// 冷
+今天 太 冷 了 。 = It's too cold today.
+我 有点儿 冷 。 = I'm a little cold.
+外面 很 冷 ， 多 穿 衣服 。 = It's cold outside; wear more clothes.
+// 里
+书 在 书包 里 。 = The book is in the schoolbag.
+房间 里 没有 人 。 = There's no one in the room.
+我 家 里 有 一 只 猫 。 = There's a cat at my home.
+// 两
+我 有 两 个 孩子 。 = I have two children.
+现在 两 点 。 = It's two o'clock.
+我 学 了 两 年 汉语 。 = I studied Chinese for two years.
+// 零
+他 考 了 零 分 。 = He got zero on the test.
+房间 号 是 三 零 八 。 = The room number is 308.
+现在 是 八 点 零 五 分 。 = It's 8:05 now.
+// 六
+我 六 点 起床 。 = I get up at six.
+我 的 妹妹 六 岁 。 = My younger sister is six.
+六 月 我们 去 旅游 。 = We're going traveling in June.
+// 妈妈
+妈妈 做 的 饭 很 好吃 。 = Mom's food is delicious.
+我 每 天 给 妈妈 打电话 。 = I call Mom every day.
+妈妈 在 家 吗 ？ = Is Mom at home?
+// 吗
+你 是 学生 吗 ？ = Are you a student?
+你 喜欢 喝 茶 吗 ？ = Do you like tea?
+明天 你 来 吗 ？ = Are you coming tomorrow?
+// 买
+我 想 买 一 件 衣服 。 = I want to buy a piece of clothing.
+你 买 了 什么 ？ = What did you buy?
+我 去 超市 买 水果 。 = I'm going to the supermarket to buy fruit.
+// 卖
+这 家 店 卖 什么 ？ = What does this shop sell?
+商店 里 卖 很 多 东西 。 = The shop sells lots of things.
+苹果 怎么 卖 ？ = How much are the apples?
+// 忙
+我 这 个 星期 很 忙 。 = I'm very busy this week.
+他 工作 很 忙 ， 没有 时间 。 = He's busy with work and has no time.
+妈妈 在 忙 什么 ？ = What's Mom busy with?
+// 猫
+我 家 有 两 只 猫 。 = My family has two cats.
+这 只 猫 很 漂亮 。 = This cat is very pretty.
+猫 在 床 上 睡觉 。 = The cat is sleeping on the bed.
+// 没关系
+对不起 ！ 没关系 。 = Sorry! – That's OK.
+没关系 ， 我们 明天 再 去 。 = No problem, we'll go again tomorrow.
+晚 一点儿 也 没关系 。 = It's fine to be a bit late.
+// 没事
+你 没事 吧 ？ = Are you OK?
+没事 ， 我 很 好 。 = It's nothing, I'm fine.
+我 今天 晚上 没事 。 = I'm free this evening.
+// 没有
+我 没有 钱 。 = I don't have any money.
+他 没有 去 学校 。 = He didn't go to school.
+这儿 没有 出租车 。 = There are no taxis here.
+// 妹妹
+我 妹妹 很 喜欢 唱 歌 。 = My younger sister loves singing.
+妹妹 在 上 小学 。 = My younger sister is in primary school.
+你 妹妹 几 岁 了 ？ = How old is your younger sister?
+// 们
+老师 们 都 很 好 。 = The teachers are all very nice.
+同学 们 ， 上课 了 ！ = Class, it's time to start!
+孩子 们 很 喜欢 这 只 狗 。 = The children love this dog.
+// 米饭
+你 吃 米饭 还是 面条儿 ？ = Do you want rice or noodles?
+中国 人 很 喜欢 吃 米饭 。 = Chinese people really like eating rice.
+这 个 菜 和 米饭 一起 吃 。 = Eat this dish with rice.
+// 面包
+我 早上 吃 面包 。 = I eat bread in the morning.
+这 个 面包 很 好吃 。 = This bread is tasty.
+我 去 超市 买 面包 和 牛奶 。 = I'm going to the supermarket to buy bread and milk.
+// 面条儿
+这 家 店 的 面条儿 很 好吃 。 = The noodles at this shop are delicious.
+你 喜欢 吃 面条儿 吗 ？ = Do you like noodles?
+我 晚饭 吃 了 面条儿 。 = I had noodles for dinner.
+// 明年
+明年 我 想 去 中国 。 = I want to go to China next year.
+他 明年 上 大学 。 = He starts university next year.
+明年 你 还 来 吗 ？ = Will you come again next year?
+// 明天
+明天 是 星期 六 。 = Tomorrow is Saturday.
+明天 我们 去 看 电影 吧 。 = Let's go see a movie tomorrow.
+明天 会 很 热 。 = It will be hot tomorrow.
+// 名字
+你 的 名字 怎么 写 ？ = How do you write your name?
+请 写 你 的 名字 。 = Please write your name.
+这 只 狗 叫 什么 名字 ？ = What's this dog's name?
+// 哪
+你 哪 天 有 时间 ？ = Which day are you free?
+哪 本 书 是 你 的 ？ = Which book is yours?
+你 喜欢 哪 件 衣服 ？ = Which piece of clothing do you like?
+// 哪个
+哪个 是 你 的 ？ = Which one is yours?
+你 想 要 哪个 ？ = Which one do you want?
+你 在 哪个 学校 上学 ？ = Which school do you go to?
+// 哪里
+你 住 在 哪里 ？ = Where do you live?
+洗手间 在 哪里 ？ = Where is the restroom?
+你 想 去 哪里 旅游 ？ = Where do you want to travel?
+// 哪儿
+你 去 哪儿 ？ = Where are you going?
+我 的 书包 在 哪儿 ？ = Where's my schoolbag?
+你 在 哪儿 工作 ？ = Where do you work?
+// 哪些
+你 喜欢 哪些 水果 ？ = Which fruits do you like?
+哪些 是 你 的 书 ？ = Which ones are your books?
+哪些 同学 明天 来 ？ = Which classmates are coming tomorrow?
+// 那
+那 是 我 的 车 。 = That's my car.
+那 我们 明天 见 。 = Then let's meet tomorrow.
+那 本 书 很 有意思 。 = That book is very interesting.
+// 那边
+那边 有 一 个 超市 。 = There's a supermarket over there.
+你 看 那边 ！ = Look over there!
+我 家 在 那边 。 = My home is over there.
+// 那个
+那个 人 是 谁 ？ = Who is that person?
+我 想 要 那个 。 = I want that one.
+那个 饭馆 的 菜 很 好吃 。 = The food at that restaurant is delicious.
+// 那里
+那里 的 天气 很 好 。 = The weather there is nice.
+你 在 那里 等 我 。 = Wait for me there.
+那里 有 很 多 人 。 = There are lots of people there.
+// 那儿
+我 明天 去 你 那儿 。 = I'll come over to your place tomorrow.
+那儿 有 一 个 书店 。 = There's a bookstore there.
+你 在 那儿 做 什么 ？ = What are you doing there?
+// 那些
+那些 苹果 很 贵 。 = Those apples are expensive.
+那些 人 是 谁 ？ = Who are those people?
+那些 书 都 是 我 的 。 = Those books are all mine.
+// 男
+我们 老师 是 男 的 。 = Our teacher is a man.
+那个 男 人 是 我 爸爸 。 = That man is my dad.
+他们 有 一 个 男 孩子 和 一 个 女 孩子 。 = They have a boy and a girl.
+// 男朋友
+她 有 男朋友 吗 ？ = Does she have a boyfriend?
+我 男朋友 是 医生 。 = My boyfriend is a doctor.
+她 的 男朋友 很 高 。 = Her boyfriend is tall.
+// 呢
+我 很 好 ， 你 呢 ？ = I'm fine, and you?
+我 的 手机 呢 ？ = Where's my phone?
+他 在 睡觉 呢 。 = He's sleeping.
+// 能
+你 明天 能 来 吗 ？ = Can you come tomorrow?
+我 能 看 一下 吗 ？ = Can I take a look?
+他 病 了 ， 不 能 上班 。 = He's sick and can't go to work.
+// 你
+你 好 吗 ？ = How are you?
+谢谢 你 ！ = Thank you!
+你 是 哪儿 人 ？ = Where are you from?
+// 你好
+你好 ， 请问 这 是 哪儿 ？ = Hello, excuse me, where is this?
+老师 ， 你好 ！ = Hello, teacher!
+你好 ， 很 高兴 认识 你 。 = Hello, nice to meet you.
+// 你们
+你们 好 ！ = Hello, everyone!
+你们 是 学生 吗 ？ = Are you students?
+你们 什么 时候 来 ？ = When are you coming?
+// 年
+我 学 汉语 一 年 了 。 = I've been learning Chinese for a year.
+一 年 有 十 二 个 月 。 = A year has twelve months.
+他 在 中国 住 了 三 年 。 = He lived in China for three years.
+// 您
+您 好 ！ = Hello! (polite)
+您 叫 什么 名字 ？ = What is your name? (polite)
+请问 ， 您 是 老师 吗 ？ = Excuse me, are you a teacher?
+// 牛奶
+我 每 天 喝 一 杯 牛奶 。 = I drink a glass of milk every day.
+牛奶 在 桌子 上 。 = The milk is on the table.
+孩子 们 都 喜欢 喝 牛奶 。 = The children all like drinking milk.
+// 女
+我们 班 女 学生 很 多 。 = There are lots of female students in our class.
+那个 女 的 是 谁 ？ = Who is that woman?
+这 个 女 医生 很 好 。 = This female doctor is very good.
+// 女儿
+我 女儿 今年 三 岁 。 = My daughter is three this year.
+他们 有 一 个 女儿 。 = They have a daughter.
+女儿 喜欢 画 画 。 = My daughter likes drawing.
+// 女朋友
+他 有 女朋友 了 。 = He has a girlfriend now.
+我 女朋友 很 漂亮 。 = My girlfriend is very pretty.
+他 和 女朋友 去 看 电影 了 。 = He went to see a movie with his girlfriend.
+// 女士
+女士 们 ， 先生 们 ， 你们 好 ！ = Ladies and gentlemen, hello!
+这 位 女士 是 我 的 老师 。 = This lady is my teacher.
+那 位 女士 在 等 你 。 = That lady is waiting for you.
+// 朋友
+我 和 朋友 一起 去 旅游 。 = I'm traveling with a friend.
+我 在 中国 有 很 多 朋友 。 = I have lots of friends in China.
+我 的 朋友 明天 来 北京 。 = My friend is coming to Beijing tomorrow.
+// 便宜
+这 个 很 便宜 。 = This is cheap.
+这儿 的 水果 很 便宜 。 = The fruit here is cheap.
+有 便宜 一点儿 的 吗 ？ = Is there a cheaper one?
+// 漂亮
+你 的 衣服 真 漂亮 。 = Your clothes are really pretty.
+这 个 房间 很 漂亮 。 = This room is lovely.
+她 的 字 写 得 很 漂亮 。 = Her handwriting is beautiful.
+// 苹果
+我 每 天 吃 一 个 苹果 。 = I eat an apple every day.
+苹果 多少 钱 ？ = How much are the apples?
+这 个 苹果 很 好吃 。 = This apple is tasty.
+// 七
+我 七 点 吃 早饭 。 = I have breakfast at seven.
+一 个 星期 有 七 天 。 = A week has seven days.
+他 七 岁 上 小学 。 = He started primary school at seven.
+// 起床
+你 几 点 起床 ？ = What time do you get up?
+快 起床 ！ = Get up, quick!
+星期天 我 起床 很 晚 。 = On Sundays I get up late.
+// 千
+这 个 手机 两 千 块 。 = This phone costs two thousand kuai.
+我们 学校 有 三 千 个 学生 。 = Our school has three thousand students.
+一 千 块 钱 太 贵 了 。 = A thousand kuai is too expensive.
+// 前
+三 年 前 ， 我 来 了 中国 。 = Three years ago, I came to China.
+上课 前 ， 我 喝 了 一 杯 咖啡 。 = Before class, I had a cup of coffee.
+睡觉 前 我 喜欢 看 书 。 = I like to read before bed.
+// 钱
+你 有 钱 吗 ？ = Do you have money?
+我 的 钱 都 花@356 了 。 = I've spent all my money.
+他 给 了 我 一 百 块 钱 。 = He gave me one hundred kuai.
+// 请
+请 进 ！ = Please come in!
+请 坐 。 = Please sit down.
+我 请 你 吃 饭 。 = I'll treat you to a meal.
+// 请问
+请问 ， 洗手间 在 哪儿 ？ = Excuse me, where's the restroom?
+请问 ， 现在 几 点 ？ = Excuse me, what time is it?
+请问 ， 去 机场 怎么 走 ？ = Excuse me, how do I get to the airport?
+// 去
+我 明天 去 北京 。 = I'm going to Beijing tomorrow.
+我们 一起 去 吧 。 = Let's go together.
+他 去 学校 了 。 = He's gone to school.
+// 去年
+去年 我 去 了 中国 。 = Last year I went to China.
+我 是 去年 来 的 。 = I came last year.
+他 去年 开始 学 汉语 。 = He started learning Chinese last year.
+// 热
+今天 太 热 了 。 = It's too hot today.
+我 想 喝 热 水 。 = I'd like some hot water.
+房间 里 太 热 了 。 = It's too hot in the room.
+// 人
+他 是 中国 人 。 = He is Chinese.
+商店 里 有 很 多 人 。 = There are lots of people in the shop.
+那个 人 是 我 哥哥 。 = That person is my older brother.
+// 认识
+我 认识 他 。 = I know him.
+你 认识 这 个 字 吗 ？ = Do you recognize this character?
+我们 是 在 大学 认识 的 。 = We met at university.
+// 日
+今天 是 五 月 一 日 。 = Today is May 1st.
+我 的 生日 是 十 月 二 日 。 = My birthday is October 2nd.
+九 月 十 日 开学 。 = School starts on September 10th.
+// 三
+我 有 三 个 好 朋友 。 = I have three good friends.
+我 在 北京 住 了 三 年 。 = I lived in Beijing for three years.
+我们 家 住 在 三 楼 。 = Our family lives on the third floor.
+// 商店
+这 个 商店 很 大 。 = This store is big.
+商店 几 点 开 门 ？ = What time does the store open?
+我 在 商店 买 了 一 件 衣服 。 = I bought a piece of clothing at the store.
+// 上
+书 在 桌子 上 。 = The book is on the table.
+我 上 个 星期 很 忙 。 = I was very busy last week.
+他 上 楼 了 。 = He went upstairs.
+// 上班
+我 八 点 上班 。 = I start work at eight.
+你 今天 上班 吗 ？ = Are you working today?
+我 坐 地铁 上班 。 = I take the subway to work.
+// 上课
+我们 九 点 上课 。 = Our class starts at nine.
+上课 的 时候 不要 说话 。 = Don't talk during class.
+他 在 上课 。 = He's in class.
+// 上午
+我 上午 有 课 。 = I have class in the morning.
+上午 十 点 我们 见 。 = Let's meet at ten in the morning.
+今天 上午 我 在 家 。 = I'm at home this morning.
+// 上学
+我 每 天 走路 上学 。 = I walk to school every day.
+我 弟弟 明年 上学 。 = My younger brother starts school next year.
+上学 的 时候 我 很 喜欢 唱 歌 。 = When I was at school, I loved singing.
+// 少
+我 的 朋友 很 少 。 = I have few friends.
+今天 人 很 少 。 = There are few people today.
+你 要 少 喝 咖啡 。 = You should drink less coffee.
+// 谁
+他 是 谁 ？ = Who is he?
+这 是 谁 的 书 ？ = Whose book is this?
+谁 想 去 ？ = Who wants to go?
+// 什么
+你 想 吃 什么 ？ = What do you want to eat?
+这 是 什么 ？ = What is this?
+你 什么 时候 回 家 ？ = When are you going home?
+// 生病
+我 生病 了 。 = I'm sick.
+他 生病 了 ， 没有 来 上课 。 = He was sick and didn't come to class.
+多 穿 衣服 ， 不要 生病 。 = Wear more clothes so you don't get sick.
+// 十
+我 十 岁 的 时候 去 了 北京 。 = When I was ten, I went to Beijing.
+现在 十 点 。 = It's ten o'clock now.
+我们 班 有 十 个 女 学生 。 = Our class has ten female students.
+// 时候
+我 吃 饭 的 时候 看 电视 。 = I watch TV while I eat.
+你 什么 时候 有 时间 ？ = When are you free?
+下雨 的 时候 我 不 出去 。 = When it rains, I don't go out.
+// 时间
+你 明天 有 时间 吗 ？ = Do you have time tomorrow?
+我 没有 时间 。 = I don't have time.
+时间 不 早 了 ， 我 要 走 了 。 = It's getting late; I need to go.
+// 事
+你 有 什么 事 ？ = What can I do for you?
+我 今天 有 事 ， 不 能 去 。 = I have something on today, so I can't go.
+这 件 事 我 不 知道 。 = I don't know about this.
+// 是
+我 是 学生 。 = I'm a student.
+这 是 我 的 妈妈 。 = This is my mom.
+他 是 不 是 你 哥哥 ？ = Is he your older brother?
+// 手机
+你 的 手机 是 新 的 吗 ？ = Is your phone new?
+他 在 手机 上 看 书 。 = He reads books on his phone.
+我 的 手机 在 书包 里 。 = My phone is in my schoolbag.
+// 书
+这 是 一 本 中文 书 。 = This is a Chinese book.
+我 去 书店 买 书 。 = I'm going to the bookstore to buy books.
+你 的 书 在 桌子 上 。 = Your book is on the table.
+// 书店
+学校 旁边 有 一 个 书店 。 = There's a bookstore next to the school.
+这 个 书店 很 大 。 = This bookstore is big.
+我们 在 书店 门口 见 。 = Let's meet at the bookstore entrance.
+// 水
+我 想 喝 水 。 = I want to drink some water.
+请 给 我 一 杯 热 水 。 = Please give me a glass of hot water.
+多 喝 水 对 身体 好 。 = Drinking more water is good for your health.
+// 水果
+你 喜欢 吃 什么 水果 ？ = What fruit do you like?
+我 每 天 都 吃 水果 。 = I eat fruit every day.
+妈妈 买 了 很 多 水果 。 = Mom bought lots of fruit.
+// 睡
+我 想 睡 一会儿 。 = I want to sleep for a bit.
+你 昨天 睡 得 好 吗 ？ = Did you sleep well last night?
+孩子 已经 睡 了 。 = The child is already asleep.
+// 睡觉
+我 十 一 点 睡觉 。 = I go to bed at eleven.
+你 几 点 睡觉 ？ = What time do you go to bed?
+睡觉 前 不要 看 手机 。 = Don't look at your phone before bed.
+// 说
+你 说 什么 ？ = What did you say?
+请 再 说 一 次 。 = Please say it again.
+他 说 他 明天 来 。 = He says he's coming tomorrow.
+// 说话
+他 说话 很 快 。 = He talks fast.
+你 说话 慢 一点儿 。 = Speak a little slower.
+我 不 想 说话 。 = I don't want to talk.
+// 四
+我 四 点 下班 。 = I finish work at four.
+他 四 岁 了 。 = He's four.
+我们 住 在 四 楼 。 = We live on the fourth floor.
+// 岁
+我 女儿 两 岁 。 = My daughter is two.
+爷爷 今年 八 十 岁 。 = Grandpa is eighty this year.
+他 比 我 大 三 岁 。 = He's three years older than me.
+// 他
+他 是 我 哥哥 。 = He's my older brother.
+他 在 哪儿 ？ = Where is he?
+我 很 喜欢 他 。 = I like him a lot.

@@ -1,0 +1,400 @@
+// 它
+我 有 一 只 猫 ， 它 很 漂亮 。 = I have a cat; it's very pretty.
+这 个 手机 很 好 ， 它 是 新 的 。 = This phone is good; it's new.
+它 在 床 上 睡觉 。 = It's sleeping on the bed.
+// 她
+她 是 我 的 姐姐 。 = She's my older sister.
+她 在 医院 工作 。 = She works at a hospital.
+我 很 喜欢 她 。 = I like her a lot.
+// 他们
+他们 是 我 的 同学 。 = They're my classmates.
+他们 去 哪儿 了 ？ = Where did they go?
+他们 都 会 说 汉语 。 = They can all speak Chinese.
+// 它们
+我 有 两 只 猫 ， 它们 都 很 小 。 = I have two cats; they're both small.
+这些 书 很 好 ， 它们 都 是 新 的 。 = These books are good; they're all new.
+它们 在 外面 玩 。 = They're playing outside.
+// 她们
+她们 是 我 的 好 朋友 。 = They're my good friends.
+她们 在 唱 歌 。 = They're singing.
+她们 都 是 女 学生 。 = They're all female students.
+// 太
+太 好 了 ！ = That's great!
+这 个 菜 太 好吃 了 。 = This dish is so delicious.
+你 走 得 太 快 了 。 = You walk too fast.
+// 天
+我 每 天 学习 汉语 。 = I study Chinese every day.
+我 在 北京 住 了 五 天 。 = I stayed in Beijing for five days.
+一 天 有 二 十 四 个 小时 。 = A day has twenty-four hours.
+// 天气
+今天 天气 怎么样 ？ = What's the weather like today?
+明天 天气 很 好 。 = The weather will be good tomorrow.
+天气 太 热 了 ， 我 不 想 出去 。 = It's too hot; I don't want to go out.
+// 听
+你 听 ！ = Listen!
+我 喜欢 听 歌 。 = I like listening to songs.
+请 听 老师 说 。 = Please listen to the teacher.
+// 听见
+你 听见 了 吗 ？ = Did you hear that?
+我 没有 听见 。 = I didn't hear it.
+我 听见 有 人 叫 我 。 = I heard someone calling me.
+// 同学
+他 是 我 的 同学 。 = He's my classmate.
+我 和 同学 一起 学习 。 = I study with my classmates.
+同学 们 ， 你们 好 ！ = Hello, class!
+// 外
+门 外 有 人 。 = There's someone outside the door.
+我 在 学校 外 等 你 。 = I'll wait for you outside the school.
+学校 外 有 很 多 饭馆 。 = There are lots of restaurants outside the school.
+// 外边
+外边 下雨 了 。 = It's raining outside.
+孩子 们 在 外边 玩 。 = The children are playing outside.
+外边 很 冷 ， 我们 进去 吧 。 = It's cold outside; let's go in.
+// 玩
+我们 去 外面 玩 吧 。 = Let's go play outside.
+你 想 去 北京 玩 吗 ？ = Do you want to visit Beijing for fun?
+他 喜欢 玩 手机 。 = He likes playing on his phone.
+// 晚
+我 今天 起床 很 晚 。 = I got up late today.
+他 每 天 都 睡 得 很 晚 。 = He goes to bed late every day.
+现在 很 晚 了 ， 你 快 睡觉 吧 。 = It's very late now; go to sleep.
+// 晚饭
+你 吃 晚饭 了 吗 ？ = Have you had dinner?
+我们 七 点 吃 晚饭 。 = We have dinner at seven.
+今天 的 晚饭 是 我 做 的 。 = I made today's dinner.
+// 晚上
+晚上 好 ！ = Good evening!
+我 晚上 喜欢 看 书 。 = I like reading in the evening.
+明天 晚上 你 有 时间 吗 ？ = Are you free tomorrow evening?
+// 喂
+喂 ， 你 好 ！ = Hello? (on the phone)
+喂 ， 你 在 哪儿 ？ = Hello, where are you?
+喂 ， 请问 你 是 谁 ？ = Hello, who's calling, please?
+// 问
+我 可以 问 你 一 个 问题 吗 ？ = Can I ask you a question?
+你 去 问 老师 吧 。 = Go and ask the teacher.
+他 问 我 几 点 了 。 = He asked me what time it was.
+// 问题
+你 有 问题 吗 ？ = Do you have any questions?
+这 个 问题 我 不 懂 。 = I don't understand this question.
+没 问题 ！ = No problem!
+// 我
+我 想 喝 咖啡 。 = I'd like a coffee.
+我 在 学校 等 你 。 = I'll wait for you at school.
+这 是 我 的 朋友 。 = This is my friend.
+// 我们
+我们 明天 去 北京 。 = We're going to Beijing tomorrow.
+我们 班 有 二 十 个 学生 。 = Our class has twenty students.
+老师 ， 我们 回来 了 ！ = Teacher, we're back!
+// 五
+我 五 点 下班 。 = I finish work at five.
+这 本 书 五 十 块 。 = This book is fifty kuai.
+我 学 了 五 个 新 汉字 。 = I learned five new characters.
+// 午饭
+你 午饭 吃 什么 ？ = What are you having for lunch?
+我们 一起 吃 午饭 吧 。 = Let's have lunch together.
+我 十 二 点 吃 午饭 。 = I have lunch at twelve.
+// 喜欢
+我 喜欢 你 。 = I like you.
+你 喜欢 什么 颜色 ？ = What color do you like?
+他 不 喜欢 下雨 天 。 = He doesn't like rainy days.
+// 下
+请 下 车 。 = Please get off.
+我们 下 个 星期 见 。 = See you next week.
+他 下 楼 了 。 = He went downstairs.
+// 下雨
+外面 下雨 了 。 = It's raining outside.
+下雨 天 我 喜欢 在 家 看 书 。 = On rainy days I like to read at home.
+昨天 下雨 了 ， 很 冷 。 = It rained yesterday, and it was cold.
+// 下班
+你 几 点 下班 ？ = What time do you get off work?
+我 下班 后 去 超市 。 = I go to the supermarket after work.
+爸爸 还 没有 下班 。 = Dad hasn't finished work yet.
+// 下课
+下课 了 ！ = Class is over!
+我们 十 一 点 下课 。 = Our class ends at eleven.
+下课 后 你 去 哪儿 ？ = Where are you going after class?
+// 下午
+下午 我 去 书店 。 = I'm going to the bookstore this afternoon.
+我们 下午 三 点 见 。 = Let's meet at three this afternoon.
+今天 下午 你 忙 吗 ？ = Are you busy this afternoon?
+// 先生
+先生 ， 你 好 ！ = Hello, sir!
+先生 ， 请问 你 要 喝 什么 ？ = Sir, what would you like to drink?
+她 的 先生 是 医生 。 = Her husband is a doctor.
+// 现在
+我 现在 很 忙 。 = I'm very busy now.
+你 现在 在 哪儿 ？ = Where are you now?
+现在 去 吃 饭 吧 。 = Let's go eat now.
+// 想
+我 想 去 中国 。 = I want to go to China.
+我 很 想 你 。 = I miss you very much.
+我 想 一下 。 = Let me think for a moment.
+// 小
+这 件 衣服 太 小 了 。 = This piece of clothing is too small.
+我 有 一 个 小 妹妹 。 = I have a little sister.
+这 只 小 猫 很 漂亮 。 = This kitten is very pretty.
+// 小朋友
+小朋友 ， 你 几 岁 了 ？ = Little one, how old are you?
+小朋友 们 在 唱 歌 。 = The children are singing.
+这些 小朋友 都 很 喜欢 狗 。 = These children all like dogs.
+// 小时
+我 每 天 工作 八 个 小时 。 = I work eight hours a day.
+坐 飞机 要 两 个 小时 。 = The flight takes two hours.
+我 学 了 一 个 小时 汉语 。 = I studied Chinese for an hour.
+// 小学
+我 的 小学 离 家 很 近 。 = My primary school was close to home.
+他 在 小学 工作 。 = He works at a primary school.
+小学 的 老师 都 很 好 。 = The primary school teachers are all very nice.
+// 小学生
+他 是 小学生 。 = He's a primary school student.
+很 多 小学生 在 学 汉语 。 = Many primary school students are learning Chinese.
+这些 小学生 很 喜欢 运动 。 = These primary school students love sports.
+// 些
+我 想 买 些 水果 。 = I want to buy some fruit.
+你 要 多 吃 些 菜 。 = You should eat more vegetables.
+我 有 些 问题 。 = I have some questions.
+// 写
+我 会 写 汉字 。 = I can write Chinese characters.
+你 在 写 什么 ？ = What are you writing?
+这 个 字 怎么 写 ？ = How do you write this character?
+// 谢谢
+谢谢 老师 ！ = Thank you, teacher!
+谢谢 你 请 我 吃 饭 。 = Thanks for treating me to a meal.
+谢谢 ， 我 很 喜欢 。 = Thanks, I really like it.
+// 新
+这 是 我 的 新 手机 。 = This is my new phone.
+我们 班 来 了 一 个 新 同学 。 = A new classmate joined our class.
+我 想 买 一 件 新 衣服 。 = I want to buy some new clothes.
+// 星期
+下 个 星期 我 去 北京 。 = I'm going to Beijing next week.
+你 星期 几 有 时间 ？ = Which day of the week are you free?
+我 每 个 星期 都 去 看 爷爷 。 = I visit Grandpa every week.
+// 星期日
+星期日 我 不 上班 。 = I don't work on Sunday.
+星期日 我们 去 看 电影 吧 。 = Let's see a movie on Sunday.
+今天 是 星期日 。 = Today is Sunday.
+// 星期天
+星期天 你 想 做 什么 ？ = What do you want to do on Sunday?
+我 星期天 在 家 休息 。 = I rest at home on Sundays.
+这 个 星期天 是 我 的 生日 。 = This Sunday is my birthday.
+// 休息
+你 累 了 ， 休息 一下 吧 。 = You're tired; take a rest.
+我 星期 六 休息 。 = I'm off on Saturday.
+我 想 在 家 休息 。 = I want to rest at home.
+// 学
+你 学 了 几 年 中文 ？ = How many years have you studied Chinese?
+我 想 学 开车 。 = I want to learn to drive.
+他 在 学 唱 中文 歌 。 = He's learning to sing Chinese songs.
+// 学生
+我们 学校 有 很 多 外国 学生 。 = Our school has many foreign students.
+他 是 我 的 学生 。 = He is my student.
+学生 们 都 来 了 。 = The students have all arrived.
+// 学习
+我 每 天 学习 两 个 小时 。 = I study for two hours every day.
+他 在 北京 学习 汉语 。 = He's studying Chinese in Beijing.
+我们 一起 学习 吧 。 = Let's study together.
+// 学校
+我 的 学校 很 大 。 = My school is big.
+学校 离 我 家 不 远 。 = The school isn't far from my home.
+今天 我 不 去 学校 。 = I'm not going to school today.
+// 雪
+下 雪 了 ！ = It's snowing!
+北京 的 雪 很 大 。 = Beijing gets heavy snow.
+我 很 喜欢 雪 。 = I really like snow.
+// 要
+我 要 一 杯 咖啡 。 = I'd like a cup of coffee.
+明天 我 要 去 北京 。 = I'm going to Beijing tomorrow.
+你 要 多 休息 。 = You need to rest more.
+// 也
+我 也 是 学生 。 = I'm a student too.
+他 也 喜欢 喝 茶 。 = He likes tea too.
+我们 也 去 吧 。 = Let's go too.
+// 一
+我 有 一 个 弟弟 。 = I have a younger brother.
+一 个 苹果 五 块 钱 。 = One apple is five kuai.
+星期 一 我 很 忙 。 = I'm busy on Monday.
+// 衣服
+我 去 买 衣服 。 = I'm going to buy clothes.
+这 件 衣服 多少 钱 ？ = How much is this piece of clothing?
+妈妈 在 洗 衣服 。 = Mom is washing clothes.
+// 医生
+医生 说 我 要 多 休息 。 = The doctor says I need to rest more.
+他 是 一 个 好 医生 。 = He's a good doctor.
+你 病 了 ， 去 看 医生 吧 。 = You're sick; go see a doctor.
+// 医院
+医院 在 哪儿 ？ = Where's the hospital?
+我 妈妈 在 医院 工作 。 = My mom works at a hospital.
+他 病 了 ， 在 医院 。 = He's sick and in the hospital.
+// 一半
+我 吃 了 一半 。 = I ate half.
+我们 班 一半 的 学生 是 女 的 。 = Half the students in our class are girls.
+这 本 书 我 看 了 一半 。 = I've read half of this book.
+// 一下
+请 等 一下 。 = Please wait a moment.
+我 看 一下 。 = Let me take a look.
+你 来 一下 。 = Come here for a second.
+// 椅子
+这 个 椅子 很 舒服 。 = This chair is comfortable.
+房间 里 有 一 个 桌子 和 两 个 椅子 。 = There's a table and two chairs in the room.
+猫 在 椅子 上 睡觉 。 = The cat is sleeping on the chair.
+// 一点儿
+我 会 说 一点儿 汉语 。 = I can speak a little Chinese.
+请 慢 一点儿 。 = A little slower, please.
+我 想 吃 一点儿 东西 。 = I'd like to eat a little something.
+// 一些
+我 买 了 一些 水果 。 = I bought some fruit.
+我 有 一些 中国 朋友 。 = I have some Chinese friends.
+我 想 问 你 一些 问题 。 = I'd like to ask you some questions.
+// 有
+我 有 一 个 哥哥 。 = I have an older brother.
+这儿 有 超市 吗 ？ = Is there a supermarket here?
+你 有 时间 吗 ？ = Do you have time?
+// 有的
+有的 人 喜欢 茶 ， 有的 人 喜欢 咖啡 。 = Some people like tea; some like coffee.
+这些 书 有的 是 新 的 。 = Some of these books are new.
+有的 学生 走路 上学 。 = Some students walk to school.
+// 有点儿
+今天 有点儿 冷 。 = It's a bit cold today.
+我 有点儿 累 。 = I'm a bit tired.
+这 个 菜 有点儿 贵 。 = This dish is a little pricey.
+// 有些
+有些 人 不 喜欢 下雨 。 = Some people don't like rain.
+我 有些 累 了 。 = I'm somewhat tired.
+有些 汉字 我 不 认识 。 = There are some characters I don't know.
+// 雨
+雨 很 大 。 = The rain is heavy.
+雨 太 大 了 ， 我们 不 去 了 。 = The rain is too heavy; we won't go.
+今天 的 雨 很 小 。 = Today's rain is light.
+// 元
+这 本 书 五 十 元 。 = This book is fifty yuan.
+一 杯 茶 十 元 。 = A cup of tea is ten yuan.
+我 有 一 百 元 。 = I have a hundred yuan.
+// 月
+我 的 生日 在 八 月 。 = My birthday is in August.
+这 个 月 我 很 忙 。 = I'm very busy this month.
+我 学 了 三 个 月 汉语 。 = I've studied Chinese for three months.
+// 再
+明天 再 来 吧 。 = Come again tomorrow.
+我 想 再 喝 一 杯 。 = I'd like another cup.
+我们 吃 了 饭 再 去 。 = We'll go after we eat.
+// 在
+我 在 家 。 = I'm at home.
+他 在 学校 学习 。 = He studies at school.
+你 在 做 什么 ？ = What are you doing?
+// 再见
+老师 ， 再见 ！ = Goodbye, teacher!
+再见 ， 明天 见 。 = Bye, see you tomorrow.
+我 要 走 了 ， 再见 ！ = I have to go, bye!
+// 早
+你 早 ！ = Good morning!
+我 今天 起床 很 早 。 = I got up early today.
+明天 早 一点儿 来 。 = Come a little earlier tomorrow.
+// 早饭
+我 早饭 喝 牛奶 。 = I have milk for breakfast.
+你 早饭 吃 了 什么 ？ = What did you have for breakfast?
+妈妈 每 天 给 我 做 早饭 。 = Mom makes me breakfast every day.
+// 早上
+早上 好 ！ = Good morning!
+我 早上 七 点 起床 。 = I get up at seven in the morning.
+今天 早上 很 冷 。 = It was cold this morning.
+// 怎么
+你 怎么 来 了 ？ = How come you're here?
+去 医院 怎么 走 ？ = How do I get to the hospital?
+你 怎么 不 吃 ？ = Why aren't you eating?
+// 怎么样
+你 的 汉语 怎么样 ？ = How's your Chinese?
+我们 明天 去 ， 怎么样 ？ = Let's go tomorrow, how about it?
+那 个 饭馆 怎么样 ？ = How is that restaurant?
+// 找
+你 找 谁 ？ = Who are you looking for?
+我 在 找 我 的 手机 。 = I'm looking for my phone.
+我 找 到 了 ！ = I found it!
+// 这
+这 是 我 的 家 。 = This is my home.
+这 本 书 是 你 的 吗 ？ = Is this book yours?
+这 件 衣服 很 便宜 。 = This piece of clothing is cheap.
+// 这边
+请 到 这边 来 。 = Please come over here.
+这边 人 很 少 。 = There are few people on this side.
+洗手间 在 这边 。 = The restroom is this way.
+// 这个
+这个 是 我 的 ， 那个 是 你 的 。 = This one is mine; that one is yours.
+我 要 这个 。 = I'll take this one.
+这个 字 我 不 认识 。 = I don't know this character.
+// 这里
+这里 是 我 的 学校 。 = This is my school.
+这里 的 菜 很 好吃 。 = The food here is delicious.
+你 来 过{guo} 这里 吗 ？ = Have you been here before?
+// 这儿
+我 在 这儿 ！ = I'm over here!
+这儿 的 东西 很 贵 。 = Things here are expensive.
+这儿 离 学校 很 近 。 = It's very close to school from here.
+// 这些
+这些 是 我 的 朋友 。 = These are my friends.
+这些 水果 很 便宜 。 = This fruit is cheap.
+这些 汉字 你 都 认识 吗 ？ = Do you know all these characters?
+// 真
+你 真 好 ！ = You're so kind!
+今天 真 热 。 = It's really hot today.
+这 个 菜 真 好吃 。 = This dish is really delicious.
+// 正在
+我 正在 吃 饭 。 = I'm eating right now.
+他 正在 上课 。 = He's in class right now.
+妈妈 正在 打电话 。 = Mom is on the phone right now.
+// 只
+我 有 一 只 猫 。 = I have a cat.
+那 只 鸟 很 漂亮 。 = That bird is very pretty.
+桌子 上 有 两 只 猫 。 = There are two cats on the table.
+// 知道
+你 知道 他 的 电话 吗 ？ = Do you know his phone number?
+我 知道 了 。 = Got it.
+你 知道 超市 在 哪儿 吗 ？ = Do you know where the supermarket is?
+// 中国
+我 想 去 中国 旅游 。 = I want to travel to China.
+中国 很 大 。 = China is big.
+他 在 中国 工作 。 = He works in China.
+// 中文
+你 会 说 中文 吗 ？ = Can you speak Chinese?
+我 的 中文 名字 很 好听 。 = My Chinese name sounds nice.
+他 每 天 看 中文 书 。 = He reads Chinese books every day.
+// 中午
+中午 我 在 学校 吃 饭 。 = I eat at school at noon.
+我们 中午 见 。 = Let's meet at noon.
+中午 很 热 。 = It's hot at noon.
+// 中学
+我 哥哥 在 上 中学 。 = My older brother is in middle school.
+我 是 中学 老师 。 = I'm a middle school teacher.
+我们 是 中学 同学 。 = We were middle school classmates.
+// 中学生
+他 是 中学生 。 = He's a middle school student.
+很 多 中学生 喜欢 打 篮球 。 = Many middle school students like playing basketball.
+中学生 每 天 都 很 忙 。 = Middle school students are busy every day.
+// 住
+你 住 在 哪儿 ？ = Where do you live?
+我 住 在 学校 旁边 。 = I live next to the school.
+我 在 酒店 住 了 两 天 。 = I stayed at the hotel for two days.
+// 桌子
+桌子 上 有 一 本 书 。 = There's a book on the table.
+这 个 桌子 太 小 了 。 = This table is too small.
+我们 买 了 一 个 新 桌子 。 = We bought a new table.
+// 字
+你 的 字 写 得 很 好 。 = Your handwriting is very good.
+我 认识 很 多 字 。 = I know lots of characters.
+这 个 字 是 什么 意思 ？ = What does this character mean?
+// 昨天
+昨天 我 去 了 书店 。 = Yesterday I went to the bookstore.
+昨天 是 星期 五 。 = Yesterday was Friday.
+你 昨天 去 哪儿 了 ？ = Where did you go yesterday?
+// 坐
+我 坐 公交车 上班 。 = I take the bus to work.
+你 坐 这儿 吧 。 = Sit here.
+我们 坐 飞机 去 吧 。 = Let's fly there.
+// 做
+我 做 完 了 。 = I've finished.
+你 会 做 中国 菜 吗 ？ = Can you cook Chinese food?
+今天 我 做 了 很 多 事 。 = I did a lot today.
+// 做饭
+我 不 会 做饭 。 = I can't cook.
+妈妈 在 做饭 。 = Mom is cooking.
+今天 晚上 我 做饭 。 = I'll cook tonight.

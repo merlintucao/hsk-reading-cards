@@ -1,0 +1,11 @@
+# Build output (made by tools/build.py)
+preview/
+dist/
+
+# Test recordings made with the macOS system voice (licensed for personal use only; not for sharing)
+audio-test/
+
+.DS_Store
+__pycache__/
+*.pyc
+.claude/settings.local.json

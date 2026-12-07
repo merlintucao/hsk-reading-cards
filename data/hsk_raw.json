@@ -1,0 +1,4502 @@
+[
+{
+"order": 0,
+"hanzi": "爱",
+"pinyin": "ài",
+"pos": "动",
+"src_gloss": "to love",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 1,
+"hanzi": "八",
+"pinyin": "bā",
+"pos": "数",
+"src_gloss": "eight",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 2,
+"hanzi": "爸爸",
+"pinyin": "bà ba",
+"pos": "名",
+"src_gloss": "father",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 3,
+"hanzi": "吧",
+"pinyin": "ba",
+"pos": "助",
+"src_gloss": "[makes a suggestion, eg. \"Let's …\")]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 4,
+"hanzi": "白天",
+"pinyin": "bái tiān",
+"pos": "名",
+"src_gloss": "daytime",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 5,
+"hanzi": "百",
+"pinyin": "bǎi",
+"pos": "数",
+"src_gloss": "hundred",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 6,
+"hanzi": "半",
+"pinyin": "bàn",
+"pos": "数、（副）",
+"src_gloss": "half",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 7,
+"hanzi": "包子",
+"pinyin": "bāo zi",
+"pos": "名",
+"src_gloss": "bao zi [steamed stuffed bun]",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 8,
+"hanzi": "杯子",
+"pinyin": "bēi zi",
+"pos": "名",
+"src_gloss": "cup; glass; mug",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 9,
+"hanzi": "本",
+"pinyin": "běn",
+"pos": "量",
+"src_gloss": "root; [measure word for books]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 10,
+"hanzi": "边",
+"pinyin": "biān",
+"pos": "名、后缀",
+"src_gloss": "side, edge, border, margin",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 11,
+"hanzi": "病",
+"pinyin": "bìng",
+"pos": "名、动",
+"src_gloss": "illness, disease, sickness",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 12,
+"hanzi": "不",
+"pinyin": "bù",
+"pos": "副",
+"src_gloss": "not; no",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 13,
+"hanzi": "不客气",
+"pinyin": "bú kè qi",
+"pos": "adjective/phrase",
+"src_gloss": "you're welcome; impolite",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 14,
+"hanzi": "不要",
+"pinyin": "bú yào",
+"pos": "副",
+"src_gloss": "don't!",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 15,
+"hanzi": "菜",
+"pinyin": "cài",
+"pos": "名",
+"src_gloss": "vegetable",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 16,
+"hanzi": "茶",
+"pinyin": "chá",
+"pos": "名",
+"src_gloss": "tea",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 17,
+"hanzi": "唱",
+"pinyin": "chàng",
+"pos": "动",
+"src_gloss": "to sing; to chant",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 18,
+"hanzi": "超市",
+"pinyin": "chāo shì",
+"pos": "名",
+"src_gloss": "supermarket",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 19,
+"hanzi": "车",
+"pinyin": "chē",
+"pos": "名",
+"src_gloss": "vehicle, wheeled conveyance",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 20,
+"hanzi": "吃",
+"pinyin": "chī",
+"pos": "动",
+"src_gloss": "to eat",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 21,
+"hanzi": "出租车",
+"pinyin": "chū zū chē",
+"pos": "名",
+"src_gloss": "taxi",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 22,
+"hanzi": "穿",
+"pinyin": "chuān",
+"pos": "动",
+"src_gloss": "to wear; to put on",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 23,
+"hanzi": "打电话",
+"pinyin": "dǎ diàn huà",
+"pos": "verb/phrase",
+"src_gloss": "to make a telephone call",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 24,
+"hanzi": "大",
+"pinyin": "dà",
+"pos": "形",
+"src_gloss": "big",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 25,
+"hanzi": "大家",
+"pinyin": "dà jiā",
+"pos": "代",
+"src_gloss": "everybody",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 26,
+"hanzi": "大学",
+"pinyin": "dà xué",
+"pos": "名",
+"src_gloss": "university",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 27,
+"hanzi": "大学生",
+"pinyin": "dà xué shēng",
+"pos": "名",
+"src_gloss": "university student",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 28,
+"hanzi": "到",
+"pinyin": "dào",
+"pos": "动",
+"src_gloss": "to arrive; to get to",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 29,
+"hanzi": "的",
+"pinyin": "de",
+"pos": "助",
+"src_gloss": "of",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 30,
+"hanzi": "第",
+"pinyin": "dì",
+"pos": "前缀",
+"src_gloss": "sequence prefix (ordinal number marker)",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 31,
+"hanzi": "弟弟",
+"pinyin": "dì di",
+"pos": "名",
+"src_gloss": "younger brother",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 32,
+"hanzi": "点",
+"pinyin": "diǎn",
+"pos": "量、（名）",
+"src_gloss": "o’clock; spot; dot",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 33,
+"hanzi": "店",
+"pinyin": "diàn",
+"pos": "名",
+"src_gloss": "shop, store, inn",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 34,
+"hanzi": "电话",
+"pinyin": "diàn huà",
+"pos": "名",
+"src_gloss": "telephone",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 35,
+"hanzi": "电脑",
+"pinyin": "diàn nǎo",
+"pos": "名",
+"src_gloss": "computer",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 36,
+"hanzi": "电视",
+"pinyin": "diàn shì",
+"pos": "名",
+"src_gloss": "TV",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 37,
+"hanzi": "电影",
+"pinyin": "diàn yǐng",
+"pos": "名",
+"src_gloss": "film; movie",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 38,
+"hanzi": "电影院",
+"pinyin": "diàn yǐng yuàn",
+"pos": "名",
+"src_gloss": "cinema; movie theater",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 39,
+"hanzi": "东西",
+"pinyin": "dōng xi",
+"pos": "名",
+"src_gloss": "thing",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 40,
+"hanzi": "都",
+"pinyin": "dōu",
+"pos": "副",
+"src_gloss": "both; all",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 41,
+"hanzi": "读",
+"pinyin": "dú",
+"pos": "动",
+"src_gloss": "read aloud",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 42,
+"hanzi": "读书",
+"pinyin": "dú shū",
+"pos": "动",
+"src_gloss": "to read a book",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 43,
+"hanzi": "对",
+"pinyin": "duì",
+"pos": "形、介、（动、量）",
+"src_gloss": "correct; right",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 44,
+"hanzi": "对不起",
+"pinyin": "duì bu qǐ",
+"pos": "动",
+"src_gloss": "sorry",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 45,
+"hanzi": "多",
+"pinyin": "duō",
+"pos": "形、动、代、（数、副）",
+"src_gloss": "many; much; more than; how",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 46,
+"hanzi": "多少",
+"pinyin": "duō shao",
+"pos": "代",
+"src_gloss": "how much/many?",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 47,
+"hanzi": "儿子",
+"pinyin": "ér zi",
+"pos": "名",
+"src_gloss": "son",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 48,
+"hanzi": "二",
+"pinyin": "èr",
+"pos": "数",
+"src_gloss": "two",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 49,
+"hanzi": "饭",
+"pinyin": "fàn",
+"pos": "名",
+"src_gloss": "cooked rice or food in general",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 50,
+"hanzi": "饭店",
+"pinyin": "fàn diàn",
+"pos": "名",
+"src_gloss": "restaurant",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 51,
+"hanzi": "房间",
+"pinyin": "fáng jiān",
+"pos": "名",
+"src_gloss": "room",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 52,
+"hanzi": "非常",
+"pinyin": "fēi cháng",
+"pos": "副",
+"src_gloss": "extremely",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 53,
+"hanzi": "飞机",
+"pinyin": "fēi jī",
+"pos": "名",
+"src_gloss": "plane",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 54,
+"hanzi": "分",
+"pinyin": "fēn",
+"pos": "量、（动、名）",
+"src_gloss": "minute; point; part; to divide",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 55,
+"hanzi": "分钟",
+"pinyin": "fēn zhōng",
+"pos": "量",
+"src_gloss": "minute",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 56,
+"hanzi": "高兴",
+"pinyin": "gāo xìng",
+"pos": "形",
+"src_gloss": "pleased; happy",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 57,
+"hanzi": "歌",
+"pinyin": "gē",
+"pos": "名",
+"src_gloss": "song",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 58,
+"hanzi": "哥哥",
+"pinyin": "gē ge",
+"pos": "名",
+"src_gloss": "elder brother",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 59,
+"hanzi": "个",
+"pinyin": "gè",
+"pos": "量",
+"src_gloss": "individual; [general measure word]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 60,
+"hanzi": "给",
+"pinyin": "gěi",
+"pos": "动、（介）",
+"src_gloss": "to give",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 61,
+"hanzi": "公司",
+"pinyin": "gōng sī",
+"pos": "名",
+"src_gloss": "company; office",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 62,
+"hanzi": "工作",
+"pinyin": "gōng zuò",
+"pos": "动、名",
+"src_gloss": "job; work",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 63,
+"hanzi": "狗",
+"pinyin": "gǒu",
+"pos": "名",
+"src_gloss": "dog",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 64,
+"hanzi": "贵",
+"pinyin": "guì",
+"pos": "形",
+"src_gloss": "expensive",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 65,
+"hanzi": "国",
+"pinyin": "guó",
+"pos": "名",
+"src_gloss": "country, nation, state",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 66,
+"hanzi": "还",
+"pinyin": "hái",
+"pos": "副",
+"src_gloss": "still",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 67,
+"hanzi": "孩子",
+"pinyin": "hái zi",
+"pos": "名",
+"src_gloss": "child; children",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 68,
+"hanzi": "汉语",
+"pinyin": "hàn yǔ",
+"pos": "名",
+"src_gloss": "Standard Chinese language",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 69,
+"hanzi": "汉字",
+"pinyin": "hàn zì",
+"pos": "名",
+"src_gloss": "Chinese character",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 70,
+"hanzi": "好",
+"pinyin": "hǎo",
+"pos": "形、（副）、（动）",
+"src_gloss": "good",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 71,
+"hanzi": "好吃",
+"pinyin": "hǎo chī",
+"pos": "形",
+"src_gloss": "delicious",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 72,
+"hanzi": "好看",
+"pinyin": "hǎo kàn",
+"pos": "形",
+"src_gloss": "good-looking",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 73,
+"hanzi": "好听",
+"pinyin": "hǎo tīng",
+"pos": "形",
+"src_gloss": "pleasant to hear",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 74,
+"hanzi": "好玩儿",
+"pinyin": "hǎo wánr",
+"pos": "形",
+"src_gloss": "fun; interesting",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 75,
+"hanzi": "号",
+"pinyin": "hào",
+"pos": "名、量",
+"src_gloss": "number; date; size",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 76,
+"hanzi": "喝",
+"pinyin": "hē",
+"pos": "动",
+"src_gloss": "to drink",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 77,
+"hanzi": "和",
+"pinyin": "hé",
+"pos": "介、连",
+"src_gloss": "and",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 78,
+"hanzi": "很",
+"pinyin": "hěn",
+"pos": "副",
+"src_gloss": "very",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 79,
+"hanzi": "后",
+"pinyin": "hòu",
+"pos": "名",
+"src_gloss": "queen, empress; behind, after",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 80,
+"hanzi": "回",
+"pinyin": "huí",
+"pos": "动、（量）",
+"src_gloss": "to return",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 81,
+"hanzi": "会",
+"pinyin": "huì",
+"pos": "动",
+"src_gloss": "to know how to; can; meeting",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 82,
+"hanzi": "火车",
+"pinyin": "huǒ chē",
+"pos": "名",
+"src_gloss": "train",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 83,
+"hanzi": "鸡蛋",
+"pinyin": "jī dàn",
+"pos": "名",
+"src_gloss": "(chicken) egg",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 84,
+"hanzi": "几",
+"pinyin": "jǐ",
+"pos": "代、数",
+"src_gloss": "how much/many? [expecting a small number]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 85,
+"hanzi": "家",
+"pinyin": "jiā",
+"pos": "名、量、（后缀）",
+"src_gloss": "family; home",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 86,
+"hanzi": "家人",
+"pinyin": "jiā rén",
+"pos": "名",
+"src_gloss": "family member",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 87,
+"hanzi": "见",
+"pinyin": "jiàn",
+"pos": "动",
+"src_gloss": "to see, to perceive with the eyes",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 88,
+"hanzi": "件",
+"pinyin": "jiàn",
+"pos": "量",
+"src_gloss": "item; [measure word for items of clothing]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 89,
+"hanzi": "饺子",
+"pinyin": "jiǎo zi",
+"pos": "名",
+"src_gloss": "dumpling",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 90,
+"hanzi": "叫",
+"pinyin": "jiào",
+"pos": "动、（介）",
+"src_gloss": "to call; to be called; to ask",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 91,
+"hanzi": "姐姐",
+"pinyin": "jiě jie",
+"pos": "名",
+"src_gloss": "elder sister",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 92,
+"hanzi": "今年",
+"pinyin": "jīn nián",
+"pos": "名",
+"src_gloss": "this year",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 93,
+"hanzi": "今天",
+"pinyin": "jīn tiān",
+"pos": "名",
+"src_gloss": "today",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 94,
+"hanzi": "九",
+"pinyin": "jiǔ",
+"pos": "数",
+"src_gloss": "nine",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 95,
+"hanzi": "觉得",
+"pinyin": "jué de",
+"pos": "动",
+"src_gloss": "to think; feel",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 96,
+"hanzi": "开",
+"pinyin": "kāi",
+"pos": "动",
+"src_gloss": "to switch on; open",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 97,
+"hanzi": "开车",
+"pinyin": "kāi chē",
+"pos": "动",
+"src_gloss": "to drive a car",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 98,
+"hanzi": "看",
+"pinyin": "kàn",
+"pos": "动",
+"src_gloss": "to see; to read; to watch; to look at",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 99,
+"hanzi": "看病",
+"pinyin": "kàn bìng",
+"pos": "动",
+"src_gloss": "to visit a doctor",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 100,
+"hanzi": "看见",
+"pinyin": "kàn jiàn",
+"pos": "动",
+"src_gloss": "see",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 101,
+"hanzi": "可以",
+"pinyin": "kě yǐ",
+"pos": "动、形",
+"src_gloss": "can; may",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 102,
+"hanzi": "课",
+"pinyin": "kè",
+"pos": "名",
+"src_gloss": "lesson",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 103,
+"hanzi": "口",
+"pinyin": "kǒu",
+"pos": "名、量",
+"src_gloss": "mouth; [measure word for family members]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 104,
+"hanzi": "块",
+"pinyin": "kuài",
+"pos": "量",
+"src_gloss": "lump; piece",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 105,
+"hanzi": "来",
+"pinyin": "lái",
+"pos": "动",
+"src_gloss": "to come",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 106,
+"hanzi": "老师",
+"pinyin": "lǎo shī",
+"pos": "名",
+"src_gloss": "teacher",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 107,
+"hanzi": "了",
+"pinyin": "le",
+"pos": "助",
+"src_gloss": "particle indicating completed action or change of state; sentence-final particle",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 108,
+"hanzi": "冷",
+"pinyin": "lěng",
+"pos": "形",
+"src_gloss": "cold",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 109,
+"hanzi": "里",
+"pinyin": "lǐ",
+"pos": "名",
+"src_gloss": "in",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 110,
+"hanzi": "两",
+"pinyin": "liǎng",
+"pos": "数",
+"src_gloss": "two (of something)",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 111,
+"hanzi": "零",
+"pinyin": "líng",
+"pos": "数",
+"src_gloss": "zero",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 112,
+"hanzi": "六",
+"pinyin": "liù",
+"pos": "数",
+"src_gloss": "six",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 113,
+"hanzi": "妈妈",
+"pinyin": "mā ma",
+"pos": "名",
+"src_gloss": "mother",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 114,
+"hanzi": "吗",
+"pinyin": "ma",
+"pos": "助",
+"src_gloss": "[makes a yes; no question]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 115,
+"hanzi": "买",
+"pinyin": "mǎi",
+"pos": "动",
+"src_gloss": "buy",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 116,
+"hanzi": "卖",
+"pinyin": "mài",
+"pos": "动",
+"src_gloss": "to sell",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 117,
+"hanzi": "忙",
+"pinyin": "máng",
+"pos": "形、动",
+"src_gloss": "busy",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 118,
+"hanzi": "猫",
+"pinyin": "māo",
+"pos": "名",
+"src_gloss": "cat",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 119,
+"hanzi": "没关系",
+"pinyin": "méi guān xi",
+"pos": "phrase",
+"src_gloss": "no problem",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 120,
+"hanzi": "没事",
+"pinyin": "méi shì",
+"pos": "动",
+"src_gloss": "it's nothing; it doesn't matter; no problem",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 121,
+"hanzi": "没有",
+"pinyin": "méi yǒu",
+"pos": "动、副",
+"src_gloss": "don't have",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 122,
+"hanzi": "妹妹",
+"pinyin": "mèi mei",
+"pos": "名",
+"src_gloss": "younger sister",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 123,
+"hanzi": "们",
+"pinyin": "men",
+"pos": "后缀",
+"src_gloss": "plural suffix for pronouns and nouns referring to people",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 124,
+"hanzi": "米饭",
+"pinyin": "mǐ fàn",
+"pos": "名",
+"src_gloss": "rice [cooked; boiled]",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 125,
+"hanzi": "面包",
+"pinyin": "miàn bāo",
+"pos": "名",
+"src_gloss": "bread",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 126,
+"hanzi": "面条儿",
+"pinyin": "miàn tiáor",
+"pos": "名",
+"src_gloss": "noodles",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 127,
+"hanzi": "明年",
+"pinyin": "míng nián",
+"pos": "名",
+"src_gloss": "next year",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 128,
+"hanzi": "明天",
+"pinyin": "míng tiān",
+"pos": "名",
+"src_gloss": "tomorrow",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 129,
+"hanzi": "名字",
+"pinyin": "míng zi",
+"pos": "名",
+"src_gloss": "given name",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 130,
+"hanzi": "哪",
+"pinyin": "nǎ",
+"pos": "代",
+"src_gloss": "which?",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 131,
+"hanzi": "哪个",
+"pinyin": "nǎ ge",
+"pos": "代",
+"src_gloss": "which; which one",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 132,
+"hanzi": "哪里",
+"pinyin": "nǎ lǐ",
+"pos": "代",
+"src_gloss": "where?",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 133,
+"hanzi": "哪儿",
+"pinyin": "nǎr",
+"pos": "代",
+"src_gloss": "where?",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 134,
+"hanzi": "哪些",
+"pinyin": "nǎ xiē",
+"pos": "代",
+"src_gloss": "which ones?",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 135,
+"hanzi": "那",
+"pinyin": "nà",
+"pos": "代、（连）",
+"src_gloss": "that; those",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 136,
+"hanzi": "那边",
+"pinyin": "nà biān",
+"pos": "代",
+"src_gloss": "over there",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 137,
+"hanzi": "那个",
+"pinyin": "nà ge",
+"pos": "代",
+"src_gloss": "that; that one",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 138,
+"hanzi": "那里",
+"pinyin": "nà lǐ",
+"pos": "代",
+"src_gloss": "there; that place",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 139,
+"hanzi": "那儿",
+"pinyin": "nàr",
+"pos": "代",
+"src_gloss": "there",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 140,
+"hanzi": "那些",
+"pinyin": "nà xiē",
+"pos": "代",
+"src_gloss": "those",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 141,
+"hanzi": "男",
+"pinyin": "nán",
+"pos": "形",
+"src_gloss": "male",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 142,
+"hanzi": "男朋友",
+"pinyin": "nán péng you",
+"pos": "名",
+"src_gloss": "boyfriend",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 143,
+"hanzi": "呢",
+"pinyin": "ne",
+"pos": "助",
+"src_gloss": "[returns; forwards a question]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 144,
+"hanzi": "能",
+"pinyin": "néng",
+"pos": "动",
+"src_gloss": "to be able to; can",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 145,
+"hanzi": "你",
+"pinyin": "nǐ",
+"pos": "代",
+"src_gloss": "you",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 146,
+"hanzi": "你好",
+"pinyin": "nǐ hǎo",
+"pos": "叹词",
+"src_gloss": "hello; hi",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 147,
+"hanzi": "你们",
+"pinyin": "nǐ men",
+"pos": "代",
+"src_gloss": "you (plural)",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 148,
+"hanzi": "年",
+"pinyin": "nián",
+"pos": "名、量",
+"src_gloss": "year",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 149,
+"hanzi": "您",
+"pinyin": "nín",
+"pos": "代",
+"src_gloss": "you [polite form]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 150,
+"hanzi": "牛奶",
+"pinyin": "niú nǎi",
+"pos": "名",
+"src_gloss": "milk",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 151,
+"hanzi": "女",
+"pinyin": "nǚ",
+"pos": "形",
+"src_gloss": "female",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 152,
+"hanzi": "女儿",
+"pinyin": "nǚ ér",
+"pos": "名",
+"src_gloss": "daughter",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 153,
+"hanzi": "女朋友",
+"pinyin": "nǚ péng you",
+"pos": "名",
+"src_gloss": "girlfriend",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 154,
+"hanzi": "女士",
+"pinyin": "nǚ shì",
+"pos": "名",
+"src_gloss": "lady; Madam; Miss",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 155,
+"hanzi": "朋友",
+"pinyin": "péng you",
+"pos": "名",
+"src_gloss": "friend",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 156,
+"hanzi": "便宜",
+"pinyin": "pián yi",
+"pos": "形",
+"src_gloss": "cheap",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 157,
+"hanzi": "漂亮",
+"pinyin": "piào liang",
+"pos": "形",
+"src_gloss": "beautiful",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 158,
+"hanzi": "苹果",
+"pinyin": "píng guǒ",
+"pos": "名",
+"src_gloss": "apple",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 159,
+"hanzi": "七",
+"pinyin": "qī",
+"pos": "数",
+"src_gloss": "seven",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 160,
+"hanzi": "起床",
+"pinyin": "qǐ chuáng",
+"pos": "动",
+"src_gloss": "get up (out of bed)",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 161,
+"hanzi": "千",
+"pinyin": "qiān",
+"pos": "数",
+"src_gloss": "thousand",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 162,
+"hanzi": "前",
+"pinyin": "qián",
+"pos": "名",
+"src_gloss": "front, forward, ahead, before",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 163,
+"hanzi": "钱",
+"pinyin": "qián",
+"pos": "名",
+"src_gloss": "money",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 164,
+"hanzi": "请",
+"pinyin": "qǐng",
+"pos": "动",
+"src_gloss": "to invite; please",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 165,
+"hanzi": "请问",
+"pinyin": "qǐng wèn",
+"pos": "动",
+"src_gloss": "Excuse me, may I ask...?",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 166,
+"hanzi": "去",
+"pinyin": "qù",
+"pos": "动",
+"src_gloss": "to go",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 167,
+"hanzi": "去年",
+"pinyin": "qù nián",
+"pos": "名",
+"src_gloss": "last year",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 168,
+"hanzi": "热",
+"pinyin": "rè",
+"pos": "形",
+"src_gloss": "hot",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 169,
+"hanzi": "人",
+"pinyin": "rén",
+"pos": "名",
+"src_gloss": "person; people",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 170,
+"hanzi": "认识",
+"pinyin": "rèn shi",
+"pos": "动",
+"src_gloss": "to know [be familiar with]",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 171,
+"hanzi": "日",
+"pinyin": "rì",
+"pos": "量、（名）",
+"src_gloss": "day [date]; sun",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 172,
+"hanzi": "三",
+"pinyin": "sān",
+"pos": "数",
+"src_gloss": "three",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 173,
+"hanzi": "商店",
+"pinyin": "shāng diàn",
+"pos": "名",
+"src_gloss": "shop",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 174,
+"hanzi": "上",
+"pinyin": "shàng",
+"pos": "名、动",
+"src_gloss": "up; above; on; previous",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 175,
+"hanzi": "上班",
+"pinyin": "shàng bān",
+"pos": "动",
+"src_gloss": "start work",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 176,
+"hanzi": "上课",
+"pinyin": "shàng kè",
+"pos": "动",
+"src_gloss": "to go to class",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 177,
+"hanzi": "上午",
+"pinyin": "shàng wǔ",
+"pos": "名",
+"src_gloss": "morning",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 178,
+"hanzi": "上学",
+"pinyin": "shàng xué",
+"pos": "动",
+"src_gloss": "to go to school",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 179,
+"hanzi": "少",
+"pinyin": "shǎo",
+"pos": "形、动",
+"src_gloss": "few",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 180,
+"hanzi": "谁",
+"pinyin": "shéi/shuí",
+"pos": "代",
+"src_gloss": "who?",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 181,
+"hanzi": "什么",
+"pinyin": "shén me",
+"pos": "代",
+"src_gloss": "what?",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 182,
+"hanzi": "生病",
+"pinyin": "shēng bìng",
+"pos": "动",
+"src_gloss": "ill; sick; unwell",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 183,
+"hanzi": "十",
+"pinyin": "shí",
+"pos": "数",
+"src_gloss": "ten",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 184,
+"hanzi": "时候",
+"pinyin": "shí hou",
+"pos": "名",
+"src_gloss": "[duration of] time",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 185,
+"hanzi": "时间",
+"pinyin": "shí jiān",
+"pos": "名",
+"src_gloss": "time",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 186,
+"hanzi": "事",
+"pinyin": "shì",
+"pos": "名",
+"src_gloss": "matter, affair, thing",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 187,
+"hanzi": "是",
+"pinyin": "shì",
+"pos": "动",
+"src_gloss": "to be",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 188,
+"hanzi": "手机",
+"pinyin": "shǒu jī",
+"pos": "名",
+"src_gloss": "mobile phone",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 189,
+"hanzi": "书",
+"pinyin": "shū",
+"pos": "名",
+"src_gloss": "book",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 190,
+"hanzi": "书店",
+"pinyin": "shū diàn",
+"pos": "名",
+"src_gloss": "bookstore",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 191,
+"hanzi": "水",
+"pinyin": "shuǐ",
+"pos": "名",
+"src_gloss": "water",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 192,
+"hanzi": "水果",
+"pinyin": "shuǐ guǒ",
+"pos": "名",
+"src_gloss": "fruit",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 193,
+"hanzi": "睡",
+"pinyin": "shuì",
+"pos": "动",
+"src_gloss": "to sleep",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 194,
+"hanzi": "睡觉",
+"pinyin": "shuì jiào",
+"pos": "动",
+"src_gloss": "to go to bed; to sleep",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 195,
+"hanzi": "说",
+"pinyin": "shuō",
+"pos": "动",
+"src_gloss": "speak",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 196,
+"hanzi": "说话",
+"pinyin": "shuō huà",
+"pos": "动",
+"src_gloss": "speak",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 197,
+"hanzi": "四",
+"pinyin": "sì",
+"pos": "数",
+"src_gloss": "four",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 198,
+"hanzi": "岁",
+"pinyin": "suì",
+"pos": "量",
+"src_gloss": "year (of crop harvests)",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 199,
+"hanzi": "他",
+"pinyin": "tā",
+"pos": "代",
+"src_gloss": "he; him",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 200,
+"hanzi": "它",
+"pinyin": "tā",
+"pos": "代",
+"src_gloss": "it",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 201,
+"hanzi": "她",
+"pinyin": "tā",
+"pos": "代",
+"src_gloss": "she; her",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 202,
+"hanzi": "他们",
+"pinyin": "tā men",
+"pos": "代",
+"src_gloss": "they",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 203,
+"hanzi": "它们",
+"pinyin": "tā men",
+"pos": "代",
+"src_gloss": "they (for inanimate objects)",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 204,
+"hanzi": "她们",
+"pinyin": "tā men",
+"pos": "代",
+"src_gloss": "they",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 205,
+"hanzi": "太",
+"pinyin": "tài",
+"pos": "副",
+"src_gloss": "very",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 206,
+"hanzi": "天",
+"pinyin": "tiān",
+"pos": "名、量",
+"src_gloss": "sky, heaven, or the celestial realm",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 207,
+"hanzi": "天气",
+"pinyin": "tiān qì",
+"pos": "名",
+"src_gloss": "weather",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 208,
+"hanzi": "听",
+"pinyin": "tīng",
+"pos": "动",
+"src_gloss": "to listen; hear",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 209,
+"hanzi": "听见",
+"pinyin": "tīng jiàn",
+"pos": "动",
+"src_gloss": "to hear",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 210,
+"hanzi": "同学",
+"pinyin": "tóng xué",
+"pos": "名",
+"src_gloss": "schoolmate; classmate",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 211,
+"hanzi": "外",
+"pinyin": "wài",
+"pos": "名",
+"src_gloss": "outside",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 212,
+"hanzi": "外边",
+"pinyin": "wài bian",
+"pos": "名",
+"src_gloss": "outside",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 213,
+"hanzi": "玩",
+"pinyin": "wán",
+"pos": "动",
+"src_gloss": "to play",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 214,
+"hanzi": "晚",
+"pinyin": "wǎn",
+"pos": "形",
+"src_gloss": "evening, night, late",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 215,
+"hanzi": "晚饭",
+"pinyin": "wǎn fàn",
+"pos": "名",
+"src_gloss": "evening meal",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 216,
+"hanzi": "晚上",
+"pinyin": "wǎn shang",
+"pos": "名",
+"src_gloss": "evening",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 217,
+"hanzi": "喂",
+"pinyin": "wèi",
+"pos": "叹",
+"src_gloss": "hello",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 218,
+"hanzi": "问",
+"pinyin": "wèn",
+"pos": "动",
+"src_gloss": "to ask",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 219,
+"hanzi": "问题",
+"pinyin": "wèn tí",
+"pos": "名",
+"src_gloss": "problem",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 220,
+"hanzi": "我",
+"pinyin": "wǒ",
+"pos": "代",
+"src_gloss": "I; me",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 221,
+"hanzi": "我们",
+"pinyin": "wǒ men",
+"pos": "代",
+"src_gloss": "we; us",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 222,
+"hanzi": "五",
+"pinyin": "wǔ",
+"pos": "数",
+"src_gloss": "five",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 223,
+"hanzi": "午饭",
+"pinyin": "wǔ fàn",
+"pos": "名",
+"src_gloss": "lunch",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 224,
+"hanzi": "喜欢",
+"pinyin": "xǐ huan",
+"pos": "动",
+"src_gloss": "to like",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 225,
+"hanzi": "下",
+"pinyin": "xià",
+"pos": "名、动、量",
+"src_gloss": "down; below",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 226,
+"hanzi": "下雨",
+"pinyin": "xià yǔ",
+"pos": "动",
+"src_gloss": "rain",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 227,
+"hanzi": "下班",
+"pinyin": "xià bān",
+"pos": "动",
+"src_gloss": "to finish work",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 228,
+"hanzi": "下课",
+"pinyin": "xià kè",
+"pos": "动",
+"src_gloss": "to finish class",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 229,
+"hanzi": "下午",
+"pinyin": "xià wǔ",
+"pos": "名",
+"src_gloss": "afternoon",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 230,
+"hanzi": "先生",
+"pinyin": "xiān sheng",
+"pos": "名",
+"src_gloss": "Mr; Sir",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 231,
+"hanzi": "现在",
+"pinyin": "xiàn zài",
+"pos": "名",
+"src_gloss": "now",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 232,
+"hanzi": "想",
+"pinyin": "xiǎng",
+"pos": "动",
+"src_gloss": "to want; to think",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 233,
+"hanzi": "小",
+"pinyin": "xiǎo",
+"pos": "形、前缀",
+"src_gloss": "small",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 234,
+"hanzi": "小朋友",
+"pinyin": "xiǎo péng yǒu",
+"pos": "名",
+"src_gloss": "child",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 235,
+"hanzi": "小时",
+"pinyin": "xiǎo shí",
+"pos": "名",
+"src_gloss": "hour",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 236,
+"hanzi": "小学",
+"pinyin": "xiǎo xué",
+"pos": "名",
+"src_gloss": "elementary school; primary school",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 237,
+"hanzi": "小学生",
+"pinyin": "xiǎo xué shēng",
+"pos": "名",
+"src_gloss": "primary school student",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 238,
+"hanzi": "些",
+"pinyin": "xiē",
+"pos": "量",
+"src_gloss": "some",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 239,
+"hanzi": "写",
+"pinyin": "xiě",
+"pos": "动",
+"src_gloss": "to write",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 240,
+"hanzi": "谢谢",
+"pinyin": "xiè xie",
+"pos": "动",
+"src_gloss": "thank you",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 241,
+"hanzi": "新",
+"pinyin": "xīn",
+"pos": "形",
+"src_gloss": "new",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 242,
+"hanzi": "星期",
+"pinyin": "xīng qī",
+"pos": "名",
+"src_gloss": "week",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 243,
+"hanzi": "星期日",
+"pinyin": "xīng qī rì",
+"pos": "名",
+"src_gloss": "Sunday",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 244,
+"hanzi": "星期天",
+"pinyin": "xīng qī tiān",
+"pos": "名",
+"src_gloss": "Sunday",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 245,
+"hanzi": "休息",
+"pinyin": "xiū xi",
+"pos": "动",
+"src_gloss": "to rest",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 246,
+"hanzi": "学",
+"pinyin": "xué",
+"pos": "动",
+"src_gloss": "to study, to learn, or knowledge",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 247,
+"hanzi": "学生",
+"pinyin": "xué shēng",
+"pos": "名",
+"src_gloss": "student",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 248,
+"hanzi": "学习",
+"pinyin": "xué xí",
+"pos": "动",
+"src_gloss": "to learn; to study",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 249,
+"hanzi": "学校",
+"pinyin": "xué xiào",
+"pos": "名",
+"src_gloss": "school",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 250,
+"hanzi": "雪",
+"pinyin": "xuě",
+"pos": "名",
+"src_gloss": "snow",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 251,
+"hanzi": "要",
+"pinyin": "yào",
+"pos": "动",
+"src_gloss": "want; be going to; ask for; demand",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 252,
+"hanzi": "也",
+"pinyin": "yě",
+"pos": "副",
+"src_gloss": "too; also",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 253,
+"hanzi": "一",
+"pinyin": "yī",
+"pos": "数",
+"src_gloss": "one; once; first; structural word between two of the same verb; as soon as; throughout",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 254,
+"hanzi": "衣服",
+"pinyin": "yī fu",
+"pos": "名",
+"src_gloss": "clothes",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 255,
+"hanzi": "医生",
+"pinyin": "yī shēng",
+"pos": "名",
+"src_gloss": "doctor",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 256,
+"hanzi": "医院",
+"pinyin": "yī yuàn",
+"pos": "名",
+"src_gloss": "hospital",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 257,
+"hanzi": "一半",
+"pinyin": "yí bàn",
+"pos": "数",
+"src_gloss": "half",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 258,
+"hanzi": "一下",
+"pinyin": "yí xià",
+"pos": "数量、（副）",
+"src_gloss": "[used after a verb] give something a go",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 259,
+"hanzi": "椅子",
+"pinyin": "yǐ zi",
+"pos": "名",
+"src_gloss": "chair",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 260,
+"hanzi": "一点儿",
+"pinyin": "yì diǎnr",
+"pos": "数量",
+"src_gloss": "a bit",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 261,
+"hanzi": "一些",
+"pinyin": "yì xiē",
+"pos": "数量",
+"src_gloss": "some",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 262,
+"hanzi": "有",
+"pinyin": "yǒu",
+"pos": "动",
+"src_gloss": "to have",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 263,
+"hanzi": "有的",
+"pinyin": "yǒu de",
+"pos": "代",
+"src_gloss": "(there are) some (who are...)",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 264,
+"hanzi": "有点儿",
+"pinyin": "yǒu diǎnr",
+"pos": "副",
+"src_gloss": "slightly",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 265,
+"hanzi": "有些",
+"pinyin": "yǒu xiē",
+"pos": "代、（副）",
+"src_gloss": "some",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 266,
+"hanzi": "雨",
+"pinyin": "yǔ",
+"pos": "名",
+"src_gloss": "rain",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 267,
+"hanzi": "元",
+"pinyin": "yuán",
+"pos": "量",
+"src_gloss": "yuan [unit of Chinese currency]; dollar",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 268,
+"hanzi": "月",
+"pinyin": "yuè",
+"pos": "名",
+"src_gloss": "month; moon",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 269,
+"hanzi": "再",
+"pinyin": "zài",
+"pos": "副",
+"src_gloss": "again",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 270,
+"hanzi": "在",
+"pinyin": "zài",
+"pos": "动、介、副",
+"src_gloss": "to be at; in; at; on",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 271,
+"hanzi": "再见",
+"pinyin": "zài jiàn",
+"pos": "动",
+"src_gloss": "goodbye",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 272,
+"hanzi": "早",
+"pinyin": "zǎo",
+"pos": "形",
+"src_gloss": "early; morning",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 273,
+"hanzi": "早饭",
+"pinyin": "zǎo fàn",
+"pos": "名",
+"src_gloss": "breakfast",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 274,
+"hanzi": "早上",
+"pinyin": "zǎo shang",
+"pos": "名",
+"src_gloss": "early morning",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 275,
+"hanzi": "怎么",
+"pinyin": "zěn me",
+"pos": "代",
+"src_gloss": "how?",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 276,
+"hanzi": "怎么样",
+"pinyin": "zěn me yàng",
+"pos": "代",
+"src_gloss": "how about it",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 277,
+"hanzi": "找",
+"pinyin": "zhǎo",
+"pos": "动",
+"src_gloss": "to find; to look for",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 278,
+"hanzi": "这",
+"pinyin": "zhè",
+"pos": "代",
+"src_gloss": "this",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 279,
+"hanzi": "这边",
+"pinyin": "zhè biān",
+"pos": "代",
+"src_gloss": "this side",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 280,
+"hanzi": "这个",
+"pinyin": "zhè ge",
+"pos": "代",
+"src_gloss": "this; this one",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 281,
+"hanzi": "这里",
+"pinyin": "zhè lǐ",
+"pos": "代",
+"src_gloss": "here",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 282,
+"hanzi": "这儿",
+"pinyin": "zhèr",
+"pos": "代",
+"src_gloss": "here",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 283,
+"hanzi": "这些",
+"pinyin": "zhè xiē",
+"pos": "代",
+"src_gloss": "these",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 284,
+"hanzi": "真",
+"pinyin": "zhēn",
+"pos": "副、（形）",
+"src_gloss": "real; so (+adjective)",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 285,
+"hanzi": "正在",
+"pinyin": "zhèng zài",
+"pos": "副",
+"src_gloss": "currently; in the process of",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 286,
+"hanzi": "只",
+"pinyin": "zhī",
+"pos": "量",
+"src_gloss": "individual [measure word for small animals]",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 287,
+"hanzi": "知道",
+"pinyin": "zhī dào",
+"pos": "动",
+"src_gloss": "know; realise; be aware of",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 288,
+"hanzi": "中国",
+"pinyin": "zhōng guó",
+"pos": "名",
+"src_gloss": "China",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 289,
+"hanzi": "中文",
+"pinyin": "zhōng wén",
+"pos": "名",
+"src_gloss": "Chinese [written language]",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 290,
+"hanzi": "中午",
+"pinyin": "zhōng wǔ",
+"pos": "名",
+"src_gloss": "midday",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 291,
+"hanzi": "中学",
+"pinyin": "zhōng xué",
+"pos": "名",
+"src_gloss": "middle school",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 292,
+"hanzi": "中学生",
+"pinyin": "zhōng xué shēng",
+"pos": "名",
+"src_gloss": "middle-school student",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 293,
+"hanzi": "住",
+"pinyin": "zhù",
+"pos": "动",
+"src_gloss": "to live; stay (a number of nights)",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 294,
+"hanzi": "桌子",
+"pinyin": "zhuō zi",
+"pos": "名",
+"src_gloss": "table",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 295,
+"hanzi": "字",
+"pinyin": "zì",
+"pos": "名",
+"src_gloss": "(Chinese) character",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 296,
+"hanzi": "昨天",
+"pinyin": "zuó tiān",
+"pos": "名",
+"src_gloss": "yesterday",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 297,
+"hanzi": "坐",
+"pinyin": "zuò",
+"pos": "动",
+"src_gloss": "to sit",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 298,
+"hanzi": "做",
+"pinyin": "zuò",
+"pos": "动",
+"src_gloss": "to do; to be; become (an occupation)",
+"level": 1,
+"kind": "char"
+},
+{
+"order": 299,
+"hanzi": "做饭",
+"pinyin": "zuò fàn",
+"pos": "动词",
+"src_gloss": "to prepare a meal",
+"level": 1,
+"kind": "word"
+},
+{
+"order": 300,
+"hanzi": "啊",
+"pinyin": "a",
+"pos": "助",
+"src_gloss": "ah",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 301,
+"hanzi": "爱好",
+"pinyin": "ài hào",
+"pos": "动、名",
+"src_gloss": "interests; hobbies",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 302,
+"hanzi": "白色",
+"pinyin": "bái sè",
+"pos": "名",
+"src_gloss": "white",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 303,
+"hanzi": "班",
+"pinyin": "bān",
+"pos": "名、（量）",
+"src_gloss": "class",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 304,
+"hanzi": "帮",
+"pinyin": "bāng",
+"pos": "动",
+"src_gloss": "to help, assist",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 305,
+"hanzi": "帮忙",
+"pinyin": "bāng máng",
+"pos": "动",
+"src_gloss": "lend a hand",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 306,
+"hanzi": "包",
+"pinyin": "bāo",
+"pos": "动、名、量",
+"src_gloss": "package; bag; to wrap; packet",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 307,
+"hanzi": "本子",
+"pinyin": "běn zi",
+"pos": "名",
+"src_gloss": "book",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 308,
+"hanzi": "比",
+"pinyin": "bǐ",
+"pos": "动、介",
+"src_gloss": "to compare",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 309,
+"hanzi": "笔",
+"pinyin": "bǐ",
+"pos": "名、（量）",
+"src_gloss": "writing brush; pen; pencil",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 310,
+"hanzi": "别",
+"pinyin": "bié",
+"pos": "副",
+"src_gloss": "separate",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 311,
+"hanzi": "不错",
+"pinyin": "bú cuò",
+"pos": "形",
+"src_gloss": "correct",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 312,
+"hanzi": "不好意思",
+"pinyin": "bù hǎo yì si",
+"pos": "动词",
+"src_gloss": "to feel embarrassed",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 313,
+"hanzi": "长",
+"pinyin": "cháng",
+"pos": "形",
+"src_gloss": "long",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 314,
+"hanzi": "车站",
+"pinyin": "chē zhàn",
+"pos": "名",
+"src_gloss": "rail station",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 315,
+"hanzi": "出",
+"pinyin": "chū",
+"pos": "动",
+"src_gloss": "to go out",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 316,
+"hanzi": "出国",
+"pinyin": "chū guó",
+"pos": "动",
+"src_gloss": "to go abroad; to leave the country",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 317,
+"hanzi": "出来",
+"pinyin": "chū lái",
+"pos": "动",
+"src_gloss": "to come out",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 318,
+"hanzi": "出门",
+"pinyin": "chū mén",
+"pos": "动",
+"src_gloss": "to go out",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 319,
+"hanzi": "出去",
+"pinyin": "chū qù",
+"pos": "动",
+"src_gloss": "to go out",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 320,
+"hanzi": "床",
+"pinyin": "chuáng",
+"pos": "名",
+"src_gloss": "bed; couch; framework",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 321,
+"hanzi": "词",
+"pinyin": "cí",
+"pos": "名",
+"src_gloss": "word, speech, statement, or a type of classical Chinese poetry",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 322,
+"hanzi": "次",
+"pinyin": "cì",
+"pos": "量、（形）",
+"src_gloss": "time; occurrence; next; second",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 323,
+"hanzi": "从",
+"pinyin": "cóng",
+"pos": "介、（副）",
+"src_gloss": "from; since; to follow",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 324,
+"hanzi": "从小",
+"pinyin": "cóng xiǎo",
+"pos": "副",
+"src_gloss": "from childhood",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 325,
+"hanzi": "错",
+"pinyin": "cuò",
+"pos": "形",
+"src_gloss": "wrong",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 326,
+"hanzi": "打",
+"pinyin": "dǎ",
+"pos": "动",
+"src_gloss": "to hit, to strike, to make (a phone call)",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 327,
+"hanzi": "打车",
+"pinyin": "dǎ chē",
+"pos": "动",
+"src_gloss": "to take a taxi (in town)",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 328,
+"hanzi": "打开",
+"pinyin": "dǎ kāi",
+"pos": "动",
+"src_gloss": "to open",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 329,
+"hanzi": "但",
+"pinyin": "dàn",
+"pos": "连、（副）",
+"src_gloss": "but, however, only, just",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 330,
+"hanzi": "但是",
+"pinyin": "dàn shì",
+"pos": "连",
+"src_gloss": "but; however",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 331,
+"hanzi": "得",
+"pinyin": "de",
+"pos": "助",
+"src_gloss": "[particle to connect verb to adverb]",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 332,
+"hanzi": "地",
+"pinyin": "de",
+"pos": "助",
+"src_gloss": "...ly [particle to connect adverb to verb]",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 333,
+"hanzi": "等",
+"pinyin": "děng",
+"pos": "动、（介）",
+"src_gloss": "to wait; to wait for",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 334,
+"hanzi": "地铁",
+"pinyin": "dì tiě",
+"pos": "名",
+"src_gloss": "underground train; tube; metro",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 335,
+"hanzi": "点",
+"pinyin": "diǎn",
+"pos": "动、（名、量）",
+"src_gloss": "to order; to light; to nod",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 336,
+"hanzi": "懂",
+"pinyin": "dǒng",
+"pos": "动",
+"src_gloss": "to understand",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 337,
+"hanzi": "动",
+"pinyin": "dòng",
+"pos": "动",
+"src_gloss": "to move, to act, to change",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 338,
+"hanzi": "饭馆",
+"pinyin": "fàn guǎn",
+"pos": "名",
+"src_gloss": "restaurant",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 339,
+"hanzi": "飞",
+"pinyin": "fēi",
+"pos": "动",
+"src_gloss": "to fly",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 340,
+"hanzi": "高",
+"pinyin": "gāo",
+"pos": "形、名",
+"src_gloss": "high; tall",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 341,
+"hanzi": "高中",
+"pinyin": "gāo zhōng",
+"pos": "名",
+"src_gloss": "senior high school",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 342,
+"hanzi": "告诉",
+"pinyin": "gào su",
+"pos": "动",
+"src_gloss": "to tell",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 343,
+"hanzi": "个子",
+"pinyin": "gè zi",
+"pos": "名",
+"src_gloss": "height; stature",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 344,
+"hanzi": "跟",
+"pinyin": "gēn",
+"pos": "介、连、（名、动）",
+"src_gloss": "with; to follow",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 345,
+"hanzi": "公交车",
+"pinyin": "gōng jiāo chē",
+"pos": "名",
+"src_gloss": "public transport vehicle",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 346,
+"hanzi": "过",
+"pinyin": "guò",
+"pos": "动",
+"src_gloss": "to celebrate (a birthday)",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 347,
+"hanzi": "过来",
+"pinyin": "guò lái",
+"pos": "动",
+"src_gloss": "to come over",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 348,
+"hanzi": "过年",
+"pinyin": "guò nián",
+"pos": "动",
+"src_gloss": "to celebrate the Chinese New Year",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 349,
+"hanzi": "过去",
+"pinyin": "guò qù",
+"pos": "动",
+"src_gloss": "to pass; to go over; to go past",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 350,
+"hanzi": "过",
+"pinyin": "guo",
+"pos": "助",
+"src_gloss": "aspect particle indicating past experience",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 351,
+"hanzi": "还是",
+"pinyin": "hái shi",
+"pos": "副、连",
+"src_gloss": "...or...? [in a question]",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 352,
+"hanzi": "黑色",
+"pinyin": "hēi sè",
+"pos": "名",
+"src_gloss": "black",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 353,
+"hanzi": "红茶",
+"pinyin": "hóng chá",
+"pos": "名",
+"src_gloss": "black tea",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 354,
+"hanzi": "红色",
+"pinyin": "hóng sè",
+"pos": "名",
+"src_gloss": "red (color)",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 355,
+"hanzi": "后面",
+"pinyin": "hòu miàn",
+"pos": "名",
+"src_gloss": "at the back; behind; later",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 356,
+"hanzi": "花",
+"pinyin": "huā",
+"pos": "动",
+"src_gloss": "spend",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 357,
+"hanzi": "花",
+"pinyin": "huā",
+"pos": "名、（形）",
+"src_gloss": "flower; blossom; patterned; colorful",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 358,
+"hanzi": "画",
+"pinyin": "huà",
+"pos": "动、名",
+"src_gloss": "to draw; paint (pictures)",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 359,
+"hanzi": "坏",
+"pinyin": "huài",
+"pos": "形",
+"src_gloss": "bad",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 360,
+"hanzi": "回来",
+"pinyin": "huí lái",
+"pos": "动",
+"src_gloss": "to return; to come back",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 361,
+"hanzi": "回去",
+"pinyin": "huí qù",
+"pos": "动",
+"src_gloss": "to return",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 362,
+"hanzi": "机场",
+"pinyin": "jī chǎng",
+"pos": "名",
+"src_gloss": "airport",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 363,
+"hanzi": "机票",
+"pinyin": "jī piào",
+"pos": "名",
+"src_gloss": "air ticket",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 364,
+"hanzi": "记得",
+"pinyin": "jì de",
+"pos": "动",
+"src_gloss": "to remember",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 365,
+"hanzi": "间",
+"pinyin": "jiān",
+"pos": "量、（名）",
+"src_gloss": "between; space; interval",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 366,
+"hanzi": "教",
+"pinyin": "jiāo",
+"pos": "动",
+"src_gloss": "to teach",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 367,
+"hanzi": "教室",
+"pinyin": "jiào shì",
+"pos": "名",
+"src_gloss": "classroom",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 368,
+"hanzi": "介绍",
+"pinyin": "jiè shào",
+"pos": "动",
+"src_gloss": "introduce",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 369,
+"hanzi": "进",
+"pinyin": "jìn",
+"pos": "动",
+"src_gloss": "to enter",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 370,
+"hanzi": "近",
+"pinyin": "jìn",
+"pos": "形",
+"src_gloss": "near; close by",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 371,
+"hanzi": "进来",
+"pinyin": "jìn lái",
+"pos": "动",
+"src_gloss": "to come in",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 372,
+"hanzi": "进去",
+"pinyin": "jìn qù",
+"pos": "动",
+"src_gloss": "to go in",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 373,
+"hanzi": "经常",
+"pinyin": "jīng cháng",
+"pos": "副",
+"src_gloss": "often; regularly",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 374,
+"hanzi": "酒店",
+"pinyin": "jiǔ diàn",
+"pos": "名",
+"src_gloss": "wine shop",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 375,
+"hanzi": "就",
+"pinyin": "jiù",
+"pos": "副、（介）",
+"src_gloss": "then; just; simply; at once",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 376,
+"hanzi": "咖啡",
+"pinyin": "kā fēi",
+"pos": "名",
+"src_gloss": "coffee",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 377,
+"hanzi": "开始",
+"pinyin": "kāi shǐ",
+"pos": "动、名",
+"src_gloss": "to begin",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 378,
+"hanzi": "开学",
+"pinyin": "kāi xué",
+"pos": "动",
+"src_gloss": "foundation of a University or College",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 379,
+"hanzi": "考",
+"pinyin": "kǎo",
+"pos": "动",
+"src_gloss": "to examine, test, or investigate",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 380,
+"hanzi": "考试",
+"pinyin": "kǎo shì",
+"pos": "动、名",
+"src_gloss": "examination",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 381,
+"hanzi": "可能",
+"pinyin": "kě néng",
+"pos": "形、名、动",
+"src_gloss": "perhaps; possibly",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 382,
+"hanzi": "裤子",
+"pinyin": "kù zi",
+"pos": "名",
+"src_gloss": "trousers",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 383,
+"hanzi": "快",
+"pinyin": "kuài",
+"pos": "形、副",
+"src_gloss": "fast; quick",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 384,
+"hanzi": "快乐",
+"pinyin": "kuài lè",
+"pos": "形",
+"src_gloss": "happy",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 385,
+"hanzi": "快要",
+"pinyin": "kuài yào",
+"pos": "副",
+"src_gloss": "nearly at the point of (doing sth); about to (do sth)",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 386,
+"hanzi": "篮球",
+"pinyin": "lán qiú",
+"pos": "名",
+"src_gloss": "basketball",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 387,
+"hanzi": "累",
+"pinyin": "lèi",
+"pos": "形、动",
+"src_gloss": "tired",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 388,
+"hanzi": "离",
+"pinyin": "lí",
+"pos": "动",
+"src_gloss": "to be distant from; to leave",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 389,
+"hanzi": "里面",
+"pinyin": "lǐ miàn",
+"pos": "名",
+"src_gloss": "inside",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 390,
+"hanzi": "楼",
+"pinyin": "lóu",
+"pos": "名",
+"src_gloss": "multi-storied building",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 391,
+"hanzi": "路",
+"pinyin": "lù",
+"pos": "名",
+"src_gloss": "road; route; bus number",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 392,
+"hanzi": "路上",
+"pinyin": "lù shang",
+"pos": "名",
+"src_gloss": "on the road",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 393,
+"hanzi": "旅游",
+"pinyin": "lǚ yóu",
+"pos": "动",
+"src_gloss": "tourism",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 394,
+"hanzi": "绿茶",
+"pinyin": "lǜ chá",
+"pos": "名",
+"src_gloss": "green tea",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 395,
+"hanzi": "绿色",
+"pinyin": "lǜ sè",
+"pos": "名、（形）",
+"src_gloss": "green",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 396,
+"hanzi": "慢",
+"pinyin": "màn",
+"pos": "形",
+"src_gloss": "slow",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 397,
+"hanzi": "没意思",
+"pinyin": "méi yì si",
+"pos": "形容词",
+"src_gloss": "boring",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 398,
+"hanzi": "每",
+"pinyin": "měi",
+"pos": "代、（副）",
+"src_gloss": "every; each",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 399,
+"hanzi": "门",
+"pinyin": "mén",
+"pos": "名",
+"src_gloss": "door",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 400,
+"hanzi": "门口",
+"pinyin": "mén kǒu",
+"pos": "名",
+"src_gloss": "doorway",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 401,
+"hanzi": "门票",
+"pinyin": "mén piào",
+"pos": "名",
+"src_gloss": "ticket (for theater, cinema etc)",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 402,
+"hanzi": "面",
+"pinyin": "miàn",
+"pos": "后缀、（动、名、量）",
+"src_gloss": "side; aspect; surface",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 403,
+"hanzi": "名",
+"pinyin": "míng",
+"pos": "名、量",
+"src_gloss": "name",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 404,
+"hanzi": "拿",
+"pinyin": "ná",
+"pos": "动",
+"src_gloss": "to take",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 405,
+"hanzi": "那么",
+"pinyin": "nà me",
+"pos": "代、连",
+"src_gloss": "like that",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 406,
+"hanzi": "那样",
+"pinyin": "nà yàng",
+"pos": "代",
+"src_gloss": "that kind",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 407,
+"hanzi": "奶茶",
+"pinyin": "nǎi chá",
+"pos": "名",
+"src_gloss": "milk tea",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 408,
+"hanzi": "奶奶",
+"pinyin": "nǎi nai",
+"pos": "名",
+"src_gloss": "grandmother [father's mother]",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 409,
+"hanzi": "男孩儿",
+"pinyin": "nán háir",
+"pos": "名",
+"src_gloss": "boy",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 410,
+"hanzi": "鸟",
+"pinyin": "niǎo",
+"pos": "名",
+"src_gloss": "bird",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 411,
+"hanzi": "女孩儿",
+"pinyin": "nǚ háir",
+"pos": "名",
+"src_gloss": "girl",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 412,
+"hanzi": "旁边",
+"pinyin": "páng biān",
+"pos": "名",
+"src_gloss": "next to",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 413,
+"hanzi": "跑",
+"pinyin": "pǎo",
+"pos": "动",
+"src_gloss": "to run, to dash",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 414,
+"hanzi": "跑步",
+"pinyin": "pǎo bù",
+"pos": "动",
+"src_gloss": "running; jogging",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 415,
+"hanzi": "票",
+"pinyin": "piào",
+"pos": "名",
+"src_gloss": "ticket",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 416,
+"hanzi": "妻子",
+"pinyin": "qī zi",
+"pos": "名",
+"src_gloss": "wife",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 417,
+"hanzi": "起来",
+"pinyin": "qǐ lái",
+"pos": "动",
+"src_gloss": "stand up; sit up; rise to one's feet",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 418,
+"hanzi": "前面",
+"pinyin": "qián miàn",
+"pos": "名",
+"src_gloss": "front",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 419,
+"hanzi": "晴",
+"pinyin": "qíng",
+"pos": "形",
+"src_gloss": "fine; sunny",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 420,
+"hanzi": "球",
+"pinyin": "qiú",
+"pos": "名",
+"src_gloss": "ball, sphere, globe",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 421,
+"hanzi": "让",
+"pinyin": "ràng",
+"pos": "动、（介）",
+"src_gloss": "to let; to allow; to yield",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 422,
+"hanzi": "肉",
+"pinyin": "ròu",
+"pos": "名",
+"src_gloss": "flesh; meat",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 423,
+"hanzi": "商场",
+"pinyin": "shāng chǎng",
+"pos": "名",
+"src_gloss": "shopping mall",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 424,
+"hanzi": "上来",
+"pinyin": "shàng lái",
+"pos": "动",
+"src_gloss": "to come up",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 425,
+"hanzi": "上面",
+"pinyin": "shàng miàn",
+"pos": "名",
+"src_gloss": "on top of",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 426,
+"hanzi": "上去",
+"pinyin": "shàng qù",
+"pos": "动",
+"src_gloss": "to go up",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 427,
+"hanzi": "上网",
+"pinyin": "shàng wǎng",
+"pos": "动",
+"src_gloss": "get on the internet",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 428,
+"hanzi": "身体",
+"pinyin": "shēn tǐ",
+"pos": "名",
+"src_gloss": "body; health",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 429,
+"hanzi": "生日",
+"pinyin": "shēng rì",
+"pos": "名",
+"src_gloss": "birthday",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 430,
+"hanzi": "时",
+"pinyin": "shí",
+"pos": "名、（量）",
+"src_gloss": "time; season; period",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 431,
+"hanzi": "事情",
+"pinyin": "shì qing",
+"pos": "名",
+"src_gloss": "matter; affair; thing",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 432,
+"hanzi": "手",
+"pinyin": "shǒu",
+"pos": "名",
+"src_gloss": "hand",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 433,
+"hanzi": "手表",
+"pinyin": "shǒu biǎo",
+"pos": "名",
+"src_gloss": "watch",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 434,
+"hanzi": "书包",
+"pinyin": "shū bāo",
+"pos": "名",
+"src_gloss": "schoolbag",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 435,
+"hanzi": "舒服",
+"pinyin": "shū fu",
+"pos": "形",
+"src_gloss": "comfortable",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 436,
+"hanzi": "送",
+"pinyin": "sòng",
+"pos": "动",
+"src_gloss": "to give (present); deliver; see someone off",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 437,
+"hanzi": "虽然",
+"pinyin": "suī rán",
+"pos": "连",
+"src_gloss": "although; even though",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 438,
+"hanzi": "所以",
+"pinyin": "suǒ yǐ",
+"pos": "连",
+"src_gloss": "therefore",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 439,
+"hanzi": "疼",
+"pinyin": "téng",
+"pos": "形、（动）",
+"src_gloss": "pain",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 440,
+"hanzi": "踢",
+"pinyin": "tī",
+"pos": "动",
+"src_gloss": "to kick",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 441,
+"hanzi": "题",
+"pinyin": "tí",
+"pos": "名",
+"src_gloss": "question",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 442,
+"hanzi": "条",
+"pinyin": "tiáo",
+"pos": "量、（名）",
+"src_gloss": "measure word for long thin things; strip",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 443,
+"hanzi": "跳舞",
+"pinyin": "tiào wǔ",
+"pos": "动",
+"src_gloss": "to dance",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 444,
+"hanzi": "头",
+"pinyin": "tóu",
+"pos": "名、（量）、（形）",
+"src_gloss": "head; top, end; first",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 445,
+"hanzi": "外国",
+"pinyin": "wài guó",
+"pos": "名",
+"src_gloss": "foreign (country)",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 446,
+"hanzi": "外面",
+"pinyin": "wài miàn",
+"pos": "名",
+"src_gloss": "outside (also pr. [wài mian] for this sense)",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 447,
+"hanzi": "完",
+"pinyin": "wán",
+"pos": "动",
+"src_gloss": "to finish; [+ verb indicates completion]",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 448,
+"hanzi": "万",
+"pinyin": "wàn",
+"pos": "数",
+"src_gloss": "ten thousand",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 449,
+"hanzi": "往",
+"pinyin": "wǎng",
+"pos": "动、介",
+"src_gloss": "towards",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 450,
+"hanzi": "网上",
+"pinyin": "wǎng shang",
+"pos": "名",
+"src_gloss": "online",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 451,
+"hanzi": "忘",
+"pinyin": "wàng",
+"pos": "动",
+"src_gloss": "to forget, to neglect",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 452,
+"hanzi": "位",
+"pinyin": "wèi",
+"pos": "量",
+"src_gloss": "position",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 453,
+"hanzi": "为什么",
+"pinyin": "wèi shén me",
+"pos": "adverb/phrase",
+"src_gloss": "why?",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 454,
+"hanzi": "希望",
+"pinyin": "xī wàng",
+"pos": "动",
+"src_gloss": "hope; wish",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 455,
+"hanzi": "洗",
+"pinyin": "xǐ",
+"pos": "动",
+"src_gloss": "to wash",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 456,
+"hanzi": "洗手间",
+"pinyin": "xǐ shǒu jiān",
+"pos": "名",
+"src_gloss": "toilets; washroom",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 457,
+"hanzi": "下来",
+"pinyin": "xià lái",
+"pos": "动",
+"src_gloss": "to come down",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 458,
+"hanzi": "下面",
+"pinyin": "xià miàn",
+"pos": "名",
+"src_gloss": "below",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 459,
+"hanzi": "下去",
+"pinyin": "xià qù",
+"pos": "动",
+"src_gloss": "to go down",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 460,
+"hanzi": "小孩儿",
+"pinyin": "xiǎo háir",
+"pos": "名",
+"src_gloss": "child; kid",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 461,
+"hanzi": "小时候",
+"pinyin": "xiǎo shí hou",
+"pos": "名",
+"src_gloss": "in one's childhood",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 462,
+"hanzi": "笑",
+"pinyin": "xiào",
+"pos": "动",
+"src_gloss": "to laugh; smile",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 463,
+"hanzi": "姓",
+"pinyin": "xìng",
+"pos": "名、动",
+"src_gloss": "surname",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 464,
+"hanzi": "姓名",
+"pinyin": "xìng míng",
+"pos": "名",
+"src_gloss": "surname and given name",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 465,
+"hanzi": "颜色",
+"pinyin": "yán sè",
+"pos": "名",
+"src_gloss": "colour",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 466,
+"hanzi": "眼睛",
+"pinyin": "yǎn jing",
+"pos": "名",
+"src_gloss": "eye",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 467,
+"hanzi": "药",
+"pinyin": "yào",
+"pos": "名",
+"src_gloss": "medicine",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 468,
+"hanzi": "药店",
+"pinyin": "yào diàn",
+"pos": "名",
+"src_gloss": "pharmacy",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 469,
+"hanzi": "爷爷",
+"pinyin": "yé ye",
+"pos": "名",
+"src_gloss": "grandfather [father's father]",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 470,
+"hanzi": "一会儿",
+"pinyin": "yí huìr",
+"pos": "数量、（副）",
+"src_gloss": "a short while",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 471,
+"hanzi": "已经",
+"pinyin": "yǐ jīng",
+"pos": "副",
+"src_gloss": "already",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 472,
+"hanzi": "一起",
+"pinyin": "yì qǐ",
+"pos": "副",
+"src_gloss": "together",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 473,
+"hanzi": "意思",
+"pinyin": "yì si",
+"pos": "名",
+"src_gloss": "meaning",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 474,
+"hanzi": "阴",
+"pinyin": "yīn",
+"pos": "形",
+"src_gloss": "cloudy",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 475,
+"hanzi": "因为",
+"pinyin": "yīn wèi",
+"pos": "介、连",
+"src_gloss": "because",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 476,
+"hanzi": "游",
+"pinyin": "yóu",
+"pos": "动",
+"src_gloss": "to swim; to travel; to wander; to move through water",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 477,
+"hanzi": "游泳",
+"pinyin": "yóu yǒng",
+"pos": "动",
+"src_gloss": "swimming",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 478,
+"hanzi": "有意思",
+"pinyin": "yǒu yì si",
+"pos": "固定短语",
+"src_gloss": "interesting",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 479,
+"hanzi": "有时",
+"pinyin": "yǒu shí",
+"pos": "副",
+"src_gloss": "sometimes",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 480,
+"hanzi": "右",
+"pinyin": "yòu",
+"pos": "名",
+"src_gloss": "right side or direction",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 481,
+"hanzi": "右边",
+"pinyin": "yòu bian",
+"pos": "名",
+"src_gloss": "on the right",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 482,
+"hanzi": "鱼",
+"pinyin": "yú",
+"pos": "名",
+"src_gloss": "fish",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 483,
+"hanzi": "远",
+"pinyin": "yuǎn",
+"pos": "形",
+"src_gloss": "far",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 484,
+"hanzi": "运动",
+"pinyin": "yùn dòng",
+"pos": "动、名",
+"src_gloss": "sport",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 485,
+"hanzi": "站",
+"pinyin": "zhàn",
+"pos": "名",
+"src_gloss": "station; stop",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 486,
+"hanzi": "丈夫",
+"pinyin": "zhàng fu",
+"pos": "名",
+"src_gloss": "husband",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 487,
+"hanzi": "这么",
+"pinyin": "zhè me",
+"pos": "代",
+"src_gloss": "so much",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 488,
+"hanzi": "这样",
+"pinyin": "zhè yàng",
+"pos": "代",
+"src_gloss": "this kind of",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 489,
+"hanzi": "着",
+"pinyin": "zhe",
+"pos": "助",
+"src_gloss": "-ing",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 490,
+"hanzi": "正",
+"pinyin": "zhèng",
+"pos": "副、（形）",
+"src_gloss": "straight; upright; correct",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 491,
+"hanzi": "周",
+"pinyin": "zhōu",
+"pos": "名、（量）",
+"src_gloss": "circumference; cycle; complete; all around",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 492,
+"hanzi": "准备",
+"pinyin": "zhǔn bèi",
+"pos": "动",
+"src_gloss": "to prepare",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 493,
+"hanzi": "自己",
+"pinyin": "zì jǐ",
+"pos": "代",
+"src_gloss": "self; oneself",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 494,
+"hanzi": "走",
+"pinyin": "zǒu",
+"pos": "动",
+"src_gloss": "go; walk",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 495,
+"hanzi": "走路",
+"pinyin": "zǒu lù",
+"pos": "动",
+"src_gloss": "to walk",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 496,
+"hanzi": "足球",
+"pinyin": "zú qiú",
+"pos": "名",
+"src_gloss": "soccer; football",
+"level": 2,
+"kind": "word"
+},
+{
+"order": 497,
+"hanzi": "最",
+"pinyin": "zuì",
+"pos": "副",
+"src_gloss": "most",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 498,
+"hanzi": "左",
+"pinyin": "zuǒ",
+"pos": "名",
+"src_gloss": "left (direction or side)",
+"level": 2,
+"kind": "char"
+},
+{
+"order": 499,
+"hanzi": "左边",
+"pinyin": "zuǒ bian",
+"pos": "名",
+"src_gloss": "on the left",
+"level": 2,
+"kind": "word"
+}
+]
