@@ -870,8 +870,8 @@ function mergeProgress(o, opts) {
   return res;
 }
 
-/* ---------- accounts: ID + 4-digit PIN, syncing progress across devices ---------- */
-// Only on the self-hosted version, whose page sets window.HSK_CONFIG.api (the claude.ai page can't
+/* ---------- accounts: log in with an ID to sync progress across devices ---------- */
+// Logging in needs only an ID (no password). Only on the self-hosted version, whose page sets window.HSK_CONFIG.api (the claude.ai page can't
 // reach a server). Guests keep progress on the device; logged-in devices send changes a few seconds
 // after they happen and fetch the account's progress when the app opens, comes back to the front,
 // or once a minute while it is open. Both sides combine progress: the newest review of each card wins.
@@ -941,8 +941,8 @@ async function syncNow(opts = {}) {
     if (syncAgain) { syncAgain = false; scheduleSync(300); }
   }
 }
-async function logIn(action, id, pin) {
-  const j = await api("/account", { body: { action, id, pin, state: packState() } });
+async function logIn(action, id) {
+  const j = await api("/account", { body: { action, id, state: packState() } });
   acct = { id: j.id, token: j.token, v: String(j.v), at: 0 };
   syncDirty = false;
   // The server has already combined this device's progress with the account's: adopt its reset count
@@ -964,10 +964,8 @@ async function logOut() {
 function acctErrorText(code) {
   return ({
     "bad-id": L("An ID has 3–20 letters or numbers, like minh.hsk (dots, dashes and underscores are fine in the middle).", "ID gồm 3–20 chữ cái không dấu hoặc số, ví dụ minh.hsk (có thể có dấu chấm, gạch ngang, gạch dưới ở giữa)."),
-    "bad-pin": L("The PIN is 4 digits.", "Mã PIN gồm 4 chữ số."),
     taken: L("That ID is taken. Choose another, or log in if it’s yours.", "ID này đã có người dùng. Hãy chọn ID khác, hoặc đăng nhập nếu đó là ID của bạn."),
-    wrong: L("Wrong ID or PIN.", "Sai ID hoặc mã PIN."),
-    locked: L("Too many wrong PINs for this ID. Try again later.", "Nhập sai PIN quá nhiều lần với ID này. Hãy thử lại sau."),
+    "not-found": L("There’s no account with that ID. Check the spelling, or create it.", "Không có tài khoản nào với ID này. Hãy kiểm tra lại, hoặc tạo tài khoản mới."),
     "slow-down": L("Too many tries from this network. Try again later.", "Mạng này thử quá nhiều lần. Hãy thử lại sau."),
     "not-configured": L("Accounts aren’t set up on this server yet.", "Máy chủ này chưa được cài đặt tài khoản."),
     offline: L("Can’t reach the server. Check your internet connection.", "Không kết nối được máy chủ. Hãy kiểm tra kết nối mạng."),
@@ -1009,8 +1007,7 @@ function acctPanelInner() {
   const create = acctForm === "create";
   const body = acctForm ? `<form class="acct-form" id="acct-form" novalidate>
         <label class="field"><span>ID</span><input id="acct-id" class="code-box code-line" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20" placeholder="minh.hsk"></label>
-        <label class="field"><span>${L("4-digit PIN", "Mã PIN 4 số")}</span><input id="acct-pin" class="code-box code-line" type="password" inputmode="numeric" maxlength="4" autocomplete="${create ? "new-password" : "current-password"}" placeholder="••••"></label>
-        ${create ? `<p class="code-msg">${L("Pick an ID you’ll remember, not your real name. A forgotten PIN can’t be recovered.", "Hãy chọn ID dễ nhớ, không nên dùng tên thật. Không thể lấy lại mã PIN nếu quên.")}</p>` : ""}
+        ${create ? `<p class="code-msg">${L("There’s no password: anyone who types your ID can open and change this progress. Pick something you’ll remember but others won’t guess, like minh.hsk.2026, not just your name.", "Không có mật khẩu: ai nhập đúng ID của bạn cũng có thể xem và thay đổi tiến độ này. Hãy chọn ID dễ nhớ nhưng khó đoán, ví dụ minh.hsk.2026, đừng chỉ dùng tên.")}</p>` : ""}
         <div class="code-btns">
           <button class="btn btn-small btn-primary" type="submit" id="acct-go">${create ? L("Create account", "Tạo tài khoản") : L("Log in", "Đăng nhập")}</button>
           <button class="btn btn-small" type="button" id="acct-cancel">${L("Cancel", "Hủy")}</button>
@@ -1024,7 +1021,7 @@ function acctPanelInner() {
       <div class="setting-text"><b>${create ? L("Create an account", "Tạo tài khoản") : acctForm ? L("Log in", "Đăng nhập") : L("Guest mode", "Chế độ khách")}</b><span>${
         create ? L("Your progress on this device goes into the new account.", "Tiến độ trên thiết bị này sẽ được đưa vào tài khoản mới.")
         : acctForm ? L("Progress on this device is combined with your account’s.", "Tiến độ trên thiết bị này sẽ được gộp với tiến độ của tài khoản.")
-        : L("Progress is saved on this device only. Log in with an ID and a 4-digit PIN to sync it across your phone and computer.", "Tiến độ chỉ được lưu trên thiết bị này. Đăng nhập bằng ID và mã PIN 4 số để đồng bộ giữa điện thoại và máy tính.")}</span></div>
+        : L("Progress is saved on this device only. Log in with an ID to sync it across your phone and computer.", "Tiến độ chỉ được lưu trên thiết bị này. Đăng nhập bằng ID để đồng bộ giữa điện thoại và máy tính.")}</span></div>
       ${body}
     </div>`;
 }
@@ -1049,9 +1046,9 @@ function bindAcctPanel() {
   if (form) form.onsubmit = async e => {
     e.preventDefault();
     const msg = document.getElementById("acct-msg"), btn = document.getElementById("acct-go");
-    const id = document.getElementById("acct-id").value, pin = document.getElementById("acct-pin").value.trim();
+    const id = document.getElementById("acct-id").value;
     btn.disabled = true; msg.className = "code-msg"; msg.textContent = L("Working…", "Đang xử lý…");
-    try { await logIn(acctForm, id, pin); acctForm = ""; redraw(); }
+    try { await logIn(acctForm, id); acctForm = ""; redraw(); }
     catch (err) { msg.className = "code-msg bad"; msg.textContent = acctErrorText(err.message); btn.disabled = false; }
   };
 }
