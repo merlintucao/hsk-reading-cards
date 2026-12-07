@@ -126,3 +126,20 @@ test("reset on one device replaces progress everywhere; login still keeps guest 
   j = await (await handleAccount(acct({ action: "login", id: "reset.me", state: state([card(7)]) }), store)).json();
   assert.deepEqual([j.state.c.map(x => x[0]), j.state.e], [[7], 1], "logging in merges this device's guest progress");
 });
+
+test("finds the Upstash settings under any prefix, and lists names (not values) when missing", async () => {
+  const { findUpstash, databaseSettingNames } = await import("../lib/store.js");
+  const { notConfigured } = await import("../lib/http.js");
+  const url = "https://eu1-fine-cat-123.upstash.io";
+  assert.deepEqual(findUpstash({ KV_REST_API_URL: url, KV_REST_API_TOKEN: "t1", KV_REST_API_READ_ONLY_TOKEN: "ro" }).names, ["KV_REST_API_URL", "KV_REST_API_TOKEN"]);
+  assert.equal(findUpstash({ STORAGE_KV_REST_API_URL: url, STORAGE_KV_REST_API_TOKEN: "t2" }).token, "t2");
+  assert.equal(findUpstash({ UPSTASH_REDIS_REST_URL: url, UPSTASH_REDIS_REST_TOKEN: "t3" }).token, "t3");
+  assert.equal(findUpstash({ REDIS_URL: "rediss://default:secret@x.upstash.io:6379" }), null);
+  assert.equal(findUpstash({ KV_REST_API_URL: url }), null, "a URL without its token isn't enough");
+  const env = { VERCEL: "1", REDIS_URL: "rediss://default:secret@x:6379", PATH: "/bin" };
+  assert.deepEqual(databaseSettingNames(env), ["REDIS_URL"]);
+  const body = await notConfigured(env).json();
+  assert.equal(body.error, "not-configured");
+  assert.deepEqual(body.found, ["REDIS_URL"]);
+  assert.ok(!JSON.stringify(body).includes("secret"), "values are never shown");
+});

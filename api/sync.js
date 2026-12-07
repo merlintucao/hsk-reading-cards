@@ -3,7 +3,7 @@
 //   POST /api/sync { state } -> combines the device's progress with the account's; returns { v, state }
 // 401 { error: "logged-out" } when the token is unknown (logged out, or the account was removed).
 import { bearer, tokenHash } from "../lib/auth.js";
-import { clientAddress, json, readJson, saveMerged } from "../lib/http.js";
+import { clientAddress, json, notConfigured, readJson, saveMerged } from "../lib/http.js";
 import { validate } from "../lib/progress.js";
 import { getStore } from "../lib/store.js";
 
@@ -18,7 +18,7 @@ async function account(request, store) {
 }
 
 export async function readSync(request, store) {
-  if (!store) return json({ error: "not-configured" }, 503);
+  if (!store) return notConfigured();
   const who = await account(request, store);
   if (!who) return json({ error: "logged-out" }, 401);
   const acct = await store.getAccount(who.id);
@@ -28,7 +28,7 @@ export async function readSync(request, store) {
 }
 
 export async function writeSync(request, store) {
-  if (!store) return json({ error: "not-configured" }, 503);
+  if (!store) return notConfigured();
   const who = await account(request, store);
   if (!who) return json({ error: "logged-out" }, 401);
   const body = await readJson(request);

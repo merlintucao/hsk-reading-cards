@@ -5,7 +5,7 @@
 // `state` is the device's progress; it is combined with the account's, and the result is returned.
 // Anyone who types an ID gets into that account: the app tells people to pick an ID others won't guess.
 import { bearer, isId, newToken, normId, tokenHash } from "../lib/auth.js";
-import { clientAddress, json, readJson, saveMerged } from "../lib/http.js";
+import { clientAddress, json, notConfigured, readJson, saveMerged } from "../lib/http.js";
 import { empty, validate } from "../lib/progress.js";
 import { getStore } from "../lib/store.js";
 
@@ -18,7 +18,7 @@ async function issue(store, id, saved) {
 }
 
 export async function handleAccount(request, store) {
-  if (!store) return json({ error: "not-configured" }, 503);
+  if (!store) return notConfigured();
   const body = await readJson(request);
   if (!body) return json({ error: "bad-request" }, 400);
 

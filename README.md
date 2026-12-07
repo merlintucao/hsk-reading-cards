@@ -69,6 +69,12 @@ Accounts need a database. Until one is connected, the site works in guest mode a
    environment variables (`UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` also work).
 3. Redeploy (Deployments › latest › Redeploy), since new variables apply only to new deployments.
 
+If the app still says "Accounts aren't set up on this server yet", open `https://<your-site>/api/sync`
+in a browser. It lists the names (never the values) of the database settings the site can see. The
+server accepts Upstash's REST URL and token under any prefix (`KV_REST_API_URL`, `STORAGE_KV_REST_API_URL`,
+`UPSTASH_REDIS_REST_URL`, ...). An empty list means the database isn't connected to the Production
+environment, or the site hasn't been redeployed since.
+
 ### How accounts work
 
 - An account is just an ID: 1–20 lowercase letters, digits, `.`, `-` or `_` (a single letter is allowed). There is no password, so
